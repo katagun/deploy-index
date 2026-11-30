@@ -1,0 +1,42 @@
+{
+  "added": [],
+  "updated": {
+    "flightcontrol": [
+      "parent_slug",
+      "source_urls"
+    ]
+  },
+  "verified": [
+    "nhost",
+    "coolify",
+    "restate-cloud",
+    "northflank",
+    "modal",
+    "fly-io",
+    "codespaces",
+    "github-pages",
+    "cloud-66",
+    "qoddi",
+    "hatchbox",
+    "wp-engine",
+    "bunny-magic-containers",
+    "code-capsules"
+  ],
+  "skipped_low_confidence": [
+    {
+      "kind": "checked_active",
+      "slug": "back4app"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "cloudtype"
+    }
+  ],
+  "identity_changes_not_applied": [],
+  "status_alerts_not_applied": [
+    "flightcontrol",
+    "deno-deploy",
+    "val-town",
+    "koyeb"
+  ]
+}
