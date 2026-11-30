@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_name": "DeployIndex",
-  "generated_on": "2026-08-23",
+  "generated_on": "2026-11-30",
   "methodology": "Seed inventory. Entries become verified through reviewed weekly research proposals.",
   "category_labels": {
     "hyperscale-cloud": "Hyperscale cloud",
@@ -1752,9 +1752,9 @@
       "source_urls": [
         "https://bunny.net/magic-containers/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "bunny.net/magic-containers read directly; 2026 footer, presented as a current paid product (14-day trial, per-unit pricing) and not labeled beta/preview."
     },
     {
       "slug": "bunny-net",
@@ -2098,9 +2098,9 @@
       "source_urls": [
         "https://www.cloud66.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "cloud66.com homepage read directly; 2026 copyright footer, active Heroku-migration offer and changelog/docs links, no shutdown notice."
     },
     {
       "slug": "cloud-foundry",
@@ -2595,9 +2595,9 @@
       "source_urls": [
         "https://www.codecapsules.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "codecapsules.io homepage read directly; 2026 copyright, current pricing tiers and a changelog link, no shutdown notice."
     },
     {
       "slug": "codesandbox",
@@ -2762,9 +2762,9 @@
       "source_urls": [
         "https://coolify.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "coolify.io homepage read directly; 2026 copyright, active changelog, new MCP-server feature, 20k+ Discord members, no end-of-life notice."
     },
     {
       "slug": "coreweave",
@@ -4060,7 +4060,7 @@
       "name": "Flightcontrol",
       "url": "https://www.flightcontrol.dev/",
       "entity_type": "provider",
-      "parent_slug": null,
+      "parent_slug": "ravion",
       "primary_category": "byoc-platform",
       "categories": [
         "byoc-platform"
@@ -4084,11 +4084,12 @@
       "summary": "An AWS deployment platform transitioning toward Ravion while continuing to operate existing application workflows.",
       "best_for": "PaaS ergonomics while keeping workloads and data inside your own cloud account.",
       "source_urls": [
-        "https://www.flightcontrol.dev/"
+        "https://www.flightcontrol.dev/",
+        "https://www.ravion.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-11-30",
+      "confidence": "high",
+      "change_note": "flightcontrol.dev's own server now issues a 301 redirect to ravion.com (?from=flightcontrol); ravion.com states 'Ravion is the successor to Flightcontrol,' built by the same team, with a guided per-service migration and no disruption for existing customers. Linking the two existing catalog records via parent_slug; the status/identity change itself is flagged separately below for manual review rather than applied here."
     },
     {
       "slug": "fluidstack",
@@ -4190,9 +4191,9 @@
       "source_urls": [
         "https://fly.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "fly.io homepage read directly; describes current VM/Postgres products across 18+ regions, links to a live status page, no outage or shutdown notice."
     },
     {
       "slug": "gcore-cloud",
@@ -4390,9 +4391,9 @@
       "source_urls": [
         "https://github.com/features/codespaces"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "github.com/features/codespaces read directly; describes current availability and pricing for all org types. The only 'beta' label found applies to JetBrains/JupyterLab integration, not Codespaces itself."
     },
     {
       "slug": "github-pages",
@@ -4423,9 +4424,9 @@
       "source_urls": [
         "https://pages.github.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "pages.github.com read directly; describes the current publishing workflow and setup steps and links to GitHub's live status page; footer copyright shown as 2025."
     },
     {
       "slug": "gitlab",
@@ -4973,9 +4974,9 @@
       "source_urls": [
         "https://www.hatchbox.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "hatchbox.io homepage read directly; 2026 copyright, current pricing ($15/server/month), a new MCP Server Beta feature, no shutdown notice."
     },
     {
       "slug": "hathora",
@@ -6252,9 +6253,9 @@
       "source_urls": [
         "https://modal.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "modal.com homepage read directly; 2026 copyright footer, active blog/changelog links, no shutdown notice."
     },
     {
       "slug": "mongodb-atlas",
@@ -6597,9 +6598,9 @@
       "source_urls": [
         "https://nhost.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "nhost.io homepage read directly; describes a managed backend platform (Postgres, GraphQL, auth, storage, functions, BYO containers) with no shutdown/rebrand notice; page itself undated."
     },
     {
       "slug": "northflank",
@@ -6641,9 +6642,9 @@
       "source_urls": [
         "https://northflank.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "northflank.com homepage read directly; 2026 copyright, active changelog/status links, confirms current PaaS/BYOC/managed-container scope matching the catalog's categorization."
     },
     {
       "slug": "northflank-byoc",
@@ -7510,9 +7511,9 @@
       "source_urls": [
         "https://qoddi.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "qoddi.com homepage read directly; 2026 copyright, current pricing/docs and a 'NEW' AI Inference feature, no shutdown notice."
     },
     {
       "slug": "qovery",
@@ -7903,9 +7904,9 @@
       "source_urls": [
         "https://restate.dev/cloud"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "restate.dev/cloud read directly; 2026 copyright, live usage-based pricing from $75/month, described as one of three current deployment options alongside self-hosted and BYOC."
     },
     {
       "slug": "rivet-cloud",
@@ -9410,9 +9411,9 @@
       "source_urls": [
         "https://wpengine.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-11-30",
+      "confidence": "medium",
+      "change_note": "wpengine.com homepage read directly; structured data shows dateModified 2026-11-20, current plans/CTAs, no acquisition or shutdown language found (the page's customer-count figures are internally inconsistent, but that's marketing copy, not a status signal)."
     },
     {
       "slug": "xano",

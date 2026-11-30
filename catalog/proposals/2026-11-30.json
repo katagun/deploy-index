@@ -1,0 +1,264 @@
+{
+  "proposal_version": 1,
+  "research_date": "2026-11-30",
+  "catalog_generated_on": "2026-08-23",
+  "research_model": "fixture",
+  "response_id": "fixture",
+  "usage": null,
+  "rotation_slugs": [
+    "nhost",
+    "leaseweb",
+    "azure-managed-disks",
+    "northflank-byoc",
+    "infomaniak-cloud",
+    "amazon-rds",
+    "fleek",
+    "codespaces",
+    "deno-deploy",
+    "firebase-app-hosting",
+    "aws-gamelift",
+    "coreweave",
+    "azure",
+    "fly-io",
+    "linode-kubernetes",
+    "cloudways",
+    "code-capsules",
+    "coolify",
+    "azure-functions",
+    "github-pages",
+    "bunny-magic-containers",
+    "hugging-face-inference-endpoints",
+    "val-town",
+    "flightcontrol",
+    "cloudsigma",
+    "northflank",
+    "modal",
+    "apache-openwhisk",
+    "hatchbox",
+    "qoddi",
+    "packetframe",
+    "azure-playfab",
+    "aws-amplify-hosting",
+    "cloud-66",
+    "restate-cloud",
+    "engine-yard",
+    "koyeb",
+    "google-app-engine",
+    "parse-platform",
+    "back4app",
+    "clever-cloud-postgresql",
+    "cloudtype",
+    "wp-engine",
+    "huawei-cloud",
+    "lambda-cloud"
+  ],
+  "summary": "WebFetch was not blocked this run for the ~20 provider domains tried (github.com, deno.com/docs.deno.com, fly.io, modal.com, northflank.com, val.town, koyeb.com, back4app.com, cloud66.com, qoddi.com, hatchbox.io, cloudtype.io, wpengine.com, bunny.net, codecapsules.io, flightcontrol.dev, ravion.com, nhost.io, coolify.io, restate.dev); each returned real first-party content, so checked_active/status_alerts below are genuine reads, not search snippets. Four findings worth review: Flightcontrol's site now 301-redirects to Ravion.com, its self-described successor (both already separate catalog records, now linked); Deno Deploy's own docs banner says it 'will be sunset in April 2027'; Val Town's homepage says it 'is shutting down on January 10, 2027'; and Koyeb's own blog confirms a definitive, not-yet-closed acquisition by Mistral AI, platform otherwise unchanged. AWS/Azure domains were skipped given known egress restrictions, so Amazon RDS, Azure Functions/Disks, etc. were left unchecked rather than guessed at; Google App Engine and Packetframe fetched but returned truncated/stale content, so neither made checked_active. No new_candidates: Sevalla, Ravion, and Koyeb already exist, and AWS App Runner's maintenance mode is already recorded as sunset. Partiri Cloud, Out Plane, AGBCLOUD, and Docker's agentic sandbox surfaced only in search snippets/listicles and were not pursued without a first-party read.",
+  "new_candidates": [],
+  "updates": [
+    {
+      "slug": "flightcontrol",
+      "patch": {
+        "name": null,
+        "url": null,
+        "entity_type": null,
+        "parent_slug_action": "set",
+        "parent_slug": "ravion",
+        "primary_category": null,
+        "categories": null,
+        "capabilities": null,
+        "operating_models": null,
+        "era": null,
+        "open_source": null,
+        "launch_year_action": "keep",
+        "launch_year": null,
+        "summary": null,
+        "best_for": null
+      },
+      "source_urls": [
+        "https://www.flightcontrol.dev/",
+        "https://www.ravion.com/"
+      ],
+      "rationale": "flightcontrol.dev's own server now issues a 301 redirect to ravion.com (?from=flightcontrol); ravion.com states 'Ravion is the successor to Flightcontrol,' built by the same team, with a guided per-service migration and no disruption for existing customers. Linking the two existing catalog records via parent_slug; the status/identity change itself is flagged separately below for manual review rather than applied here.",
+      "confidence": "high"
+    }
+  ],
+  "status_alerts": [
+    {
+      "slug": "flightcontrol",
+      "proposed_status": "sunset",
+      "proposed_availability": "existing-customers-only",
+      "effective_date": null,
+      "rationale": "First-party confirmation of the brand transition already anticipated in the catalog's seed summary: flightcontrol.dev's own server returns a 301 redirect to ravion.com, and ravion.com (same build team, per its own copy) calls itself 'the successor to Flightcontrol' with a guided per-service migration path. No remaining sign-up path found under the Flightcontrol name itself. Recommend manual review of a name/URL rename to Ravion alongside this status change; no exact transition date was given on either page.",
+      "source_urls": [
+        "https://www.flightcontrol.dev/",
+        "https://www.ravion.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "slug": "deno-deploy",
+      "proposed_status": "transitioning",
+      "proposed_availability": "general",
+      "effective_date": null,
+      "rationale": "deno.com/deploy and docs.deno.com/deploy/migration_guide both carry a first-party banner: 'Deno Deploy will be sunset in April 2027,' with 'Your existing applications keep running until then.' Neither page gives an exact day or states a reason or successor platform, and neither indicates new signups have stopped yet, so availability is left unchanged pending the human review this requires.",
+      "source_urls": [
+        "https://deno.com/deploy",
+        "https://docs.deno.com/deploy/migration_guide/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "slug": "val-town",
+      "proposed_status": "sunset",
+      "proposed_availability": "existing-customers-only",
+      "effective_date": "2027-01-10",
+      "rationale": "val.town's own homepage states 'Val Town is shutting down on January 10, 2027' and links to a winding-down announcement; the page also shows a 'Sorry, we're closed' graphic. (Secondary coverage, not relied on as the primary source, adds that new signups and billing stopped Nov 10, 2026, the service goes read-only Dec 10, 2026, and the code will be open-sourced after the Jan 10 shutdown.)",
+      "source_urls": [
+        "https://www.val.town/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "slug": "koyeb",
+      "proposed_status": "active",
+      "proposed_availability": "general",
+      "effective_date": "2026-02-17",
+      "rationale": "koyeb.com's own homepage and blog post ('Koyeb is joining Mistral AI to build the future of AI infrastructure,' dated Feb 17, 2026) confirm a definitive acquisition agreement, still subject to closing conditions with no closing date given. Per Koyeb's own post: the platform keeps operating without interruption, billing stays with Koyeb for now, no Mistral account is needed, and Pro/Scale/Enterprise plans are unaffected, but the Starter plan is being removed for new signups. Flagging the ownership change for review even though operating status is unchanged today.",
+      "source_urls": [
+        "https://www.koyeb.com/",
+        "https://www.koyeb.com/blog/koyeb-is-joining-mistral-ai-to-build-the-future-of-ai-infrastructure"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "checked_active": [
+    {
+      "slug": "nhost",
+      "source_urls": [
+        "https://nhost.io/"
+      ],
+      "note": "nhost.io homepage read directly; describes a managed backend platform (Postgres, GraphQL, auth, storage, functions, BYO containers) with no shutdown/rebrand notice; page itself undated.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "coolify",
+      "source_urls": [
+        "https://coolify.io/"
+      ],
+      "note": "coolify.io homepage read directly; 2026 copyright, active changelog, new MCP-server feature, 20k+ Discord members, no end-of-life notice.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "restate-cloud",
+      "source_urls": [
+        "https://restate.dev/cloud"
+      ],
+      "note": "restate.dev/cloud read directly; 2026 copyright, live usage-based pricing from $75/month, described as one of three current deployment options alongside self-hosted and BYOC.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "northflank",
+      "source_urls": [
+        "https://northflank.com/"
+      ],
+      "note": "northflank.com homepage read directly; 2026 copyright, active changelog/status links, confirms current PaaS/BYOC/managed-container scope matching the catalog's categorization.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "modal",
+      "source_urls": [
+        "https://modal.com/"
+      ],
+      "note": "modal.com homepage read directly; 2026 copyright footer, active blog/changelog links, no shutdown notice.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "fly-io",
+      "source_urls": [
+        "https://fly.io/"
+      ],
+      "note": "fly.io homepage read directly; describes current VM/Postgres products across 18+ regions, links to a live status page, no outage or shutdown notice.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "codespaces",
+      "source_urls": [
+        "https://github.com/features/codespaces"
+      ],
+      "note": "github.com/features/codespaces read directly; describes current availability and pricing for all org types. The only 'beta' label found applies to JetBrains/JupyterLab integration, not Codespaces itself.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "github-pages",
+      "source_urls": [
+        "https://pages.github.com/"
+      ],
+      "note": "pages.github.com read directly; describes the current publishing workflow and setup steps and links to GitHub's live status page; footer copyright shown as 2025.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "back4app",
+      "source_urls": [
+        "https://www.back4app.com/"
+      ],
+      "note": "back4app.com homepage read directly; presents itself as an active backend platform with current MCP/AI-agent integrations, no shutdown notice, but the page carries no date or changelog to anchor confidence further.",
+      "confidence": "low"
+    },
+    {
+      "slug": "cloud-66",
+      "source_urls": [
+        "https://www.cloud66.com/"
+      ],
+      "note": "cloud66.com homepage read directly; 2026 copyright footer, active Heroku-migration offer and changelog/docs links, no shutdown notice.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "qoddi",
+      "source_urls": [
+        "https://qoddi.com/"
+      ],
+      "note": "qoddi.com homepage read directly; 2026 copyright, current pricing/docs and a 'NEW' AI Inference feature, no shutdown notice.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "hatchbox",
+      "source_urls": [
+        "https://www.hatchbox.io/"
+      ],
+      "note": "hatchbox.io homepage read directly; 2026 copyright, current pricing ($15/server/month), a new MCP Server Beta feature, no shutdown notice.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "cloudtype",
+      "source_urls": [
+        "https://cloudtype.io/"
+      ],
+      "note": "cloudtype.io homepage read directly; dashboard screenshot shows a service updated '3 days ago' and running, but the page footer copyright reads 2025, so currency is not fully confirmed.",
+      "confidence": "low"
+    },
+    {
+      "slug": "wp-engine",
+      "source_urls": [
+        "https://wpengine.com/"
+      ],
+      "note": "wpengine.com homepage read directly; structured data shows dateModified 2026-11-20, current plans/CTAs, no acquisition or shutdown language found (the page's customer-count figures are internally inconsistent, but that's marketing copy, not a status signal).",
+      "confidence": "medium"
+    },
+    {
+      "slug": "bunny-magic-containers",
+      "source_urls": [
+        "https://bunny.net/magic-containers/"
+      ],
+      "note": "bunny.net/magic-containers read directly; 2026 footer, presented as a current paid product (14-day trial, per-unit pricing) and not labeled beta/preview.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "code-capsules",
+      "source_urls": [
+        "https://www.codecapsules.io/"
+      ],
+      "note": "codecapsules.io homepage read directly; 2026 copyright, current pricing tiers and a changelog link, no shutdown notice.",
+      "confidence": "medium"
+    }
+  ]
+}
