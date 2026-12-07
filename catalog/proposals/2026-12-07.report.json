@@ -1,0 +1,96 @@
+{
+  "added": [
+    "docker-agentic-platform"
+  ],
+  "updated": {
+    "platform-sh": [
+      "source_urls"
+    ],
+    "codesandbox": [
+      "parent_slug"
+    ]
+  },
+  "verified": [
+    "firebase",
+    "stacktape",
+    "ovhcloud",
+    "flux",
+    "vercel-sandbox",
+    "vercel",
+    "coreweave",
+    "dokploy",
+    "azure-functions",
+    "surge",
+    "northflank-byoc",
+    "cloudflare-pages",
+    "aws-elastic-beanstalk",
+    "restate-cloud",
+    "exoscale",
+    "cloud-66",
+    "github-pages",
+    "vercel-functions",
+    "amazon-eks",
+    "anyscale",
+    "cloudflare-sandbox",
+    "elestio",
+    "azure-app-service",
+    "aws-amplify-hosting",
+    "codesandbox",
+    "zerops",
+    "daytona"
+  ],
+  "skipped_low_confidence": [
+    {
+      "kind": "update",
+      "slug": "a2-hosting"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "hetzner-volumes"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "turso"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "akamai-functions"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "piku"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "pagely"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "apache-openwhisk"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "azure-playfab"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "hasura-cloud"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "gitlab-pages"
+    }
+  ],
+  "identity_changes_not_applied": [
+    {
+      "slug": "platform-sh",
+      "fields": [
+        "name",
+        "url"
+      ]
+    }
+  ],
+  "status_alerts_not_applied": [
+    "hathora"
+  ]
+}

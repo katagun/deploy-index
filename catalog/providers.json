@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_name": "DeployIndex",
-  "generated_on": "2026-08-23",
+  "generated_on": "2026-12-07",
   "methodology": "Seed inventory. Entries become verified through reviewed weekly research proposals.",
   "category_labels": {
     "hyperscale-cloud": "Hyperscale cloud",
@@ -528,9 +528,9 @@
       "source_urls": [
         "https://aws.amazon.com/eks/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "Official Amazon EKS page is current, referencing 2026 re:Invent content, EKS Auto Mode, and EKS Hybrid Nodes, with a 2026 copyright."
     },
     {
       "slug": "aws-gamelift",
@@ -677,9 +677,9 @@
       "source_urls": [
         "https://www.anyscale.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "anyscale.com shows a 2026 copyright and a current 'KubeRay Connect' free-trial launch banner with live workload case studies."
     },
     {
       "slug": "apache-openwhisk",
@@ -1019,9 +1019,9 @@
       "source_urls": [
         "https://aws.amazon.com/amplify/hosting/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "Official AWS Amplify Hosting page is current, with a 2026 copyright and references to re:Invent 2026 and the 2026 Gartner Magic Quadrant."
     },
     {
       "slug": "aws-app-runner",
@@ -1087,9 +1087,9 @@
       "source_urls": [
         "https://aws.amazon.com/elasticbeanstalk/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "Official AWS Elastic Beanstalk page is current, describing a newer Amazon-EKS-based Cluster Mode alongside the classic EC2 mode, with a 2026 copyright."
     },
     {
       "slug": "aws-lambda",
@@ -1157,9 +1157,9 @@
       "source_urls": [
         "https://azure.microsoft.com/products/app-service"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "Official Azure App Service page is current, promoting a new 'Premium v4' plan and citing an August-2025 Gartner Magic Quadrant report."
     },
     {
       "slug": "azure-container-apps",
@@ -1229,9 +1229,9 @@
       "source_urls": [
         "https://azure.microsoft.com/products/functions"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "Official Azure Functions page is current, citing a 2028 Linux Consumption retirement notice and current AI/MCP and Durable Functions features."
     },
     {
       "slug": "azure-aks",
@@ -2098,9 +2098,9 @@
       "source_urls": [
         "https://www.cloud66.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "cloud66.com shows a 2026 copyright, a live sign-up/sign-in flow, and current documentation, status, and changelog links."
     },
     {
       "slug": "cloud-foundry",
@@ -2282,11 +2282,12 @@
       "best_for": "Existing Cloudflare Pages projects and Git-connected static sites; Cloudflare now recommends Workers Static Assets for most new projects.",
       "source_urls": [
         "https://developers.cloudflare.com/pages/",
-        "https://developers.cloudflare.com/workers/static-assets/migration-guides/migrate-from-pages/"
+        "https://developers.cloudflare.com/workers/static-assets/migration-guides/migrate-from-pages/",
+        "https://pages.cloudflare.com/"
       ],
-      "last_verified": "2026-08-23",
+      "last_verified": "2026-12-07",
       "confidence": "high",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "change_note": "pages.cloudflare.com now 301-redirects to cloudflare.com/products/pages, which is live and describes the product; the service is active, just consolidated under the main cloudflare.com domain."
     },
     {
       "slug": "cloudflare-sandbox",
@@ -2318,9 +2319,9 @@
       "source_urls": [
         "https://developers.cloudflare.com/sandbox/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "developers.cloudflare.com/sandbox shows a 2026-09-30 dateModified and describes the current @cloudflare/sandbox package plus a scheduling-policy public beta."
     },
     {
       "slug": "cloudflare-workers",
@@ -2604,7 +2605,7 @@
       "name": "CodeSandbox",
       "url": "https://codesandbox.io/",
       "entity_type": "provider",
-      "parent_slug": null,
+      "parent_slug": "together-ai",
       "primary_category": "developer-sandbox",
       "categories": [
         "developer-sandbox"
@@ -2629,9 +2630,9 @@
       "source_urls": [
         "https://codesandbox.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "codesandbox.io is live with a 2026 copyright; it now carries a banner stating it is part of Together AI (see the related parent_slug update proposal)."
     },
     {
       "slug": "coherence",
@@ -2799,9 +2800,9 @@
       "source_urls": [
         "https://www.coreweave.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "coreweave.com promotes a GTC 2026 'CoreWeave Forge' launch and a current product nav (Forge, ARIA, Mission Control); actively maintained."
     },
     {
       "slug": "crunchy-bridge",
@@ -2963,9 +2964,9 @@
       "source_urls": [
         "https://www.daytona.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "daytona.io shows a 2026 copyright and a current feature list (Computer Use sandboxes, Startup Program); appears active."
     },
     {
       "slug": "dbos-cloud",
@@ -3309,6 +3310,41 @@
       "change_note": "Initial catalog seed; awaiting source-by-source verification."
     },
     {
+      "slug": "docker-agentic-platform",
+      "name": "Docker Agentic Platform",
+      "url": "https://www.docker.com/products/docker-agentic-platform/",
+      "entity_type": "provider",
+      "parent_slug": null,
+      "primary_category": "developer-sandbox",
+      "categories": [
+        "developer-sandbox"
+      ],
+      "capabilities": [
+        "containers",
+        "sandboxes",
+        "mcp-tooling",
+        "network-policies"
+      ],
+      "operating_models": [
+        "managed-cloud"
+      ],
+      "era": "recent",
+      "status": "beta",
+      "availability": "preview",
+      "open_source": false,
+      "launch_year": 2026,
+      "featured": false,
+      "summary": "An experimental, Docker-managed cloud service for running AI coding agents in isolated, resumable sandboxes billed per second of compute.",
+      "best_for": "Running agent CLIs such as Claude Code, Codex, or Gemini CLI in isolated cloud sandboxes with configurable network policies and MCP tool access, without managing the underlying infrastructure.",
+      "source_urls": [
+        "https://www.docker.com/products/docker-agentic-platform/",
+        "https://docs.docker.com/agentic-platform/"
+      ],
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "New candidate found during weekly discovery research: Docker's cloud-hosted AI agent sandbox product, labeled experimental, launched 2026 and not yet represented in the catalog."
+    },
+    {
       "slug": "dokku",
       "name": "Dokku",
       "url": "https://dokku.com/",
@@ -3372,9 +3408,9 @@
       "source_urls": [
         "https://dokploy.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "dokploy.com shows a 2026 copyright and a 'Dokploy Cloud' launch banner with current docs, blog, and careers links."
     },
     {
       "slug": "dreamcompute",
@@ -3638,9 +3674,9 @@
       "source_urls": [
         "https://elest.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "elest.io shows a 2026 copyright, current AI-agent (Claude Code, Codex, Cursor) integrations, and live pricing/status links."
     },
     {
       "slug": "encore-cloud",
@@ -3742,9 +3778,9 @@
       "source_urls": [
         "https://www.exoscale.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "exoscale.com shows a 2026 copyright and several 'New' product banners (Dedicated Inference, Archival Storage, VPC, KMS); clearly active."
     },
     {
       "slug": "fal",
@@ -3880,9 +3916,9 @@
       "source_urls": [
         "https://firebase.google.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Added database-platform facet so the entry is discoverable under database hosting."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "Firebase homepage loads normally and lists current Build/Run/Extensions/SDKs sections; no deprecation notice."
     },
     {
       "slug": "firebase-app-hosting",
@@ -4151,9 +4187,9 @@
       "source_urls": [
         "https://runonflux.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "runonflux.com loads with a 2026 copyright and May-2026 network stats, and lists current Hermes AI Agent Hosting and OpenClaw Hosting offerings."
     },
     {
       "slug": "fly-io",
@@ -4423,9 +4459,9 @@
       "source_urls": [
         "https://pages.github.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "pages.github.com describes the current service and links to live GitHub documentation and status pages; footer copyright reads 2025 but content otherwise reads current."
     },
     {
       "slug": "gitlab",
@@ -6680,9 +6716,9 @@
       "source_urls": [
         "https://northflank.com/product/bring-your-own-cloud"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "northflank.com/product/bring-your-own-cloud shows a 2026 copyright and a current product nav (Sandboxes, Cloud agents, GPU workloads, changelog)."
     },
     {
       "slug": "nuclio",
@@ -6995,11 +7031,12 @@
       "summary": "European cloud, dedicated servers, managed platforms, storage, and sovereign-cloud options.",
       "best_for": "General-purpose virtual machines, predictable servers, and infrastructure building blocks.",
       "source_urls": [
-        "https://www.ovhcloud.com/"
+        "https://www.ovhcloud.com/",
+        "https://us.ovhcloud.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "ovhcloud.com now redirects to us.ovhcloud.com (regional redirect); that page is live with a 2026 copyright and a current limited-time offer banner."
     },
     {
       "slug": "ovh-managed-kubernetes",
@@ -7334,11 +7371,12 @@
       "summary": "A mature enterprise application platform built around reproducible Git-driven environments and managed services.",
       "best_for": "Deploying applications without operating most of the underlying infrastructure.",
       "source_urls": [
-        "https://platform.sh/"
+        "https://platform.sh/",
+        "https://upsun.com/blog/platform-sh-is-now-upsun-note-from-our-ceo/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "Platform.sh rebranded to Upsun on 23 Sep 2025 per the official CEO blog post, and platform.sh now 301-redirects to upsun.com (confirmed by direct fetch of both URLs this run). The catalog already has a separate 'upsun' entry seeded as if it were a newer sibling product; these two records almost certainly describe the same company post-rebrand and should be merged or one archived on manual review rather than both kept active under different names."
     },
     {
       "slug": "pocketbase",
@@ -7903,9 +7941,9 @@
       "source_urls": [
         "https://restate.dev/cloud"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "restate.dev/cloud shows a 2026 copyright, a new 'Restate Harness' launch banner, and current BYOC and usage-based pricing details."
     },
     {
       "slug": "rivet-cloud",
@@ -8520,9 +8558,9 @@
       "source_urls": [
         "https://stacktape.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "Official site loads with late-2026 benchmark and cost-report dates and current MCP/CLI documentation links; appears actively maintained."
     },
     {
       "slug": "supabase",
@@ -8623,9 +8661,9 @@
       "source_urls": [
         "https://surge.sh/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "surge.sh shows a 2026 footer, a live CLI install command, current pricing tiers, and npm install stats; confirmed active."
     },
     {
       "slug": "tembo",
@@ -9173,9 +9211,9 @@
       "source_urls": [
         "https://vercel.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-07",
+      "confidence": "high",
+      "change_note": "vercel.com homepage shows November-2026 metadata and a current product list (Agent, Sandbox, AI Gateway); clearly active."
     },
     {
       "slug": "vercel-functions",
@@ -9207,9 +9245,9 @@
       "source_urls": [
         "https://vercel.com/docs/functions"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-07",
+      "confidence": "high",
+      "change_note": "Official Vercel Functions docs page is current, with a 2026-09-03 last_updated field and up-to-date runtime and pricing documentation."
     },
     {
       "slug": "vercel-sandbox",
@@ -9240,9 +9278,9 @@
       "source_urls": [
         "https://vercel.com/docs/vercel-sandbox"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "high",
+      "change_note": "Official docs page confirms Vercel Sandbox is active, with a 2026-09-22 last_updated metadata field and current SDK, CLI, and pricing documentation."
     },
     {
       "slug": "vultr",
@@ -9588,9 +9626,9 @@
       "source_urls": [
         "https://zerops.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-07",
+      "confidence": "medium",
+      "change_note": "zerops.io shows a 2026 copyright and November-2026 blog posts; the Platform product is live while Mate and Box remain marked 'Soon'."
     }
   ]
 }
