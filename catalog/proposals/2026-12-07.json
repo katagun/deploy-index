@@ -1,0 +1,474 @@
+{
+  "proposal_version": 1,
+  "research_date": "2026-12-07",
+  "catalog_generated_on": "2026-08-23",
+  "research_model": "fixture",
+  "response_id": "fixture",
+  "usage": null,
+  "rotation_slugs": [
+    "firebase",
+    "openmetal",
+    "hetzner-volumes",
+    "stacktape",
+    "ovhcloud",
+    "turso",
+    "flux",
+    "vercel-sandbox",
+    "akamai-functions",
+    "vercel",
+    "hathora",
+    "coreweave",
+    "google-cloud",
+    "oracle-container-instances",
+    "linode-kubernetes",
+    "namecheap-hosting",
+    "platform-sh",
+    "dokploy",
+    "azure-functions",
+    "surge",
+    "piku",
+    "northflank-byoc",
+    "cloudflare-pages",
+    "godaddy-hosting",
+    "aws-elastic-beanstalk",
+    "restate-cloud",
+    "pagely",
+    "exoscale",
+    "cloud-66",
+    "github-pages",
+    "vercel-functions",
+    "a2-hosting",
+    "amazon-eks",
+    "anyscale",
+    "cloudflare-sandbox",
+    "elestio",
+    "apache-openwhisk",
+    "azure-app-service",
+    "aws-amplify-hosting",
+    "codesandbox",
+    "azure-playfab",
+    "hasura-cloud",
+    "zerops",
+    "daytona",
+    "gitlab-pages"
+  ],
+  "summary": "WebFetch was NOT blocked this run (contrary to the usual expectation), so most of the 45-item weekly verification batch and several discovery leads were checked against first-party pages directly, not just search snippets. 36 of 45 verification slugs got a direct, successful fetch of their own official page and are listed in checked_active; 9 could not be verified first-party (403 responses from namecheap.com, godaddy.com, oracle.com, openmetal.io; an empty/truncated fetch of cloud.google.com; and linode-kubernetes, which only yielded a redirect to a differently-branded Akamai page) and are left unchecked rather than assumed current. Three significant, well-evidenced findings came out of verification: (1) platform.sh now 301-redirects to upsun.com, and Upsun's own CEO blog confirms Platform.sh was renamed to Upsun on 23 Sep 2025 -- the catalog already has a separate 'upsun' seed entry, so these two records likely need to be merged/reconciled by a human reviewer (proposed as an update with identity-field changes, which will not auto-apply); (2) hathora.dev now 301-redirects to gamefabric.com, and a joint Nitrado/Hathora press release plus reputable press confirm Hathora was acquired by Fireworks AI (4 Mar 2026) and wound down its gaming-hosting business, transitioning customers to Nitrado's GameFabric (proposed as a status_alert, sunset/discontinued, not auto-applied); (3) codesandbox.io's own homepage now states it is part of Together AI, matching Together AI's already-documented Dec 2024 acquisition -- Together AI is already a separate catalog entry, so a safe parent_slug update is proposed. A fourth, lower-confidence finding: a2hosting.com now permanently redirects to hosting.com following World Host Group's acquisition of A2 Hosting, though hosting.com's own blog claims A2 keeps operating under its own name, so that update is flagged low-confidence for manual review rather than asserted. One new candidate is proposed from discovery: Docker Agentic Platform, an experimental Docker-managed cloud sandbox service for AI coding agents (docker.com/products/docker-agentic-platform/), launched 2026 and not yet represented in the catalog. No other discovery leads (AGBCLOUD -- domain would not resolve; PipeOps -- product focus did not match the hosting/BYOC framing in secondary coverage; various small self-hosted PaaS projects with near-zero adoption; Rackspace Spot and Equinix Metal, both shutting down and not separately catalogued here) cleared the bar for a new candidate or an alert.",
+  "new_candidates": [
+    {
+      "slug": "docker-agentic-platform",
+      "name": "Docker Agentic Platform",
+      "url": "https://www.docker.com/products/docker-agentic-platform/",
+      "entity_type": "provider",
+      "parent_slug": null,
+      "primary_category": "developer-sandbox",
+      "categories": [
+        "developer-sandbox"
+      ],
+      "capabilities": [
+        "containers",
+        "sandboxes",
+        "mcp-tooling",
+        "network-policies"
+      ],
+      "operating_models": [
+        "managed-cloud"
+      ],
+      "era": "recent",
+      "status": "beta",
+      "availability": "preview",
+      "open_source": false,
+      "launch_year": 2026,
+      "summary": "An experimental, Docker-managed cloud service for running AI coding agents in isolated, resumable sandboxes billed per second of compute.",
+      "best_for": "Running agent CLIs such as Claude Code, Codex, or Gemini CLI in isolated cloud sandboxes with configurable network policies and MCP tool access, without managing the underlying infrastructure.",
+      "source_urls": [
+        "https://www.docker.com/products/docker-agentic-platform/",
+        "https://docs.docker.com/agentic-platform/"
+      ],
+      "confidence": "medium",
+      "change_note": "New candidate found during weekly discovery research: Docker's cloud-hosted AI agent sandbox product, labeled experimental, launched 2026 and not yet represented in the catalog."
+    }
+  ],
+  "updates": [
+    {
+      "slug": "platform-sh",
+      "patch": {
+        "name": "Upsun",
+        "url": "https://upsun.com/",
+        "entity_type": null,
+        "parent_slug_action": "keep",
+        "parent_slug": null,
+        "primary_category": null,
+        "categories": null,
+        "capabilities": null,
+        "operating_models": null,
+        "era": null,
+        "open_source": null,
+        "launch_year_action": "keep",
+        "launch_year": null,
+        "summary": null,
+        "best_for": null
+      },
+      "source_urls": [
+        "https://platform.sh/",
+        "https://upsun.com/blog/platform-sh-is-now-upsun-note-from-our-ceo/"
+      ],
+      "rationale": "Platform.sh rebranded to Upsun on 23 Sep 2025 per the official CEO blog post, and platform.sh now 301-redirects to upsun.com (confirmed by direct fetch of both URLs this run). The catalog already has a separate 'upsun' entry seeded as if it were a newer sibling product; these two records almost certainly describe the same company post-rebrand and should be merged or one archived on manual review rather than both kept active under different names.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "a2-hosting",
+      "patch": {
+        "name": null,
+        "url": "https://hosting.com/",
+        "entity_type": null,
+        "parent_slug_action": "keep",
+        "parent_slug": null,
+        "primary_category": null,
+        "categories": null,
+        "capabilities": null,
+        "operating_models": null,
+        "era": null,
+        "open_source": null,
+        "launch_year_action": "keep",
+        "launch_year": null,
+        "summary": null,
+        "best_for": null
+      },
+      "source_urls": [
+        "https://www.a2hosting.com/",
+        "https://hosting.com/blog/the-future-of-hosting-world-host-group-and-a2-hosting"
+      ],
+      "rationale": "World Host Group acquired A2 Hosting (reported Jan 2025), and a2hosting.com now permanently 301-redirects to hosting.com (confirmed by direct fetch this run). However hosting.com's own blog post states A2 Hosting 'will keep operating under its own name,' which conflicts with the full-domain redirect. Flagging low-confidence for manual review rather than asserting hosting.com is definitely the correct canonical URL.",
+      "confidence": "low"
+    },
+    {
+      "slug": "codesandbox",
+      "patch": {
+        "name": null,
+        "url": null,
+        "entity_type": null,
+        "parent_slug_action": "set",
+        "parent_slug": "together-ai",
+        "primary_category": null,
+        "categories": null,
+        "capabilities": null,
+        "operating_models": null,
+        "era": null,
+        "open_source": null,
+        "launch_year_action": "keep",
+        "launch_year": null,
+        "summary": null,
+        "best_for": null
+      },
+      "source_urls": [
+        "https://codesandbox.io/"
+      ],
+      "rationale": "codesandbox.io's own homepage now carries a banner stating 'CodeSandbox is now part of Together AI!', confirming the Together AI acquisition (announced 12 Dec 2024). Together AI is already a separate catalog entry (slug together-ai), so this proposes setting codesandbox's parent_slug accordingly; name and URL are unaffected.",
+      "confidence": "medium"
+    }
+  ],
+  "status_alerts": [
+    {
+      "slug": "hathora",
+      "proposed_status": "sunset",
+      "proposed_availability": "discontinued",
+      "effective_date": "2026-05-05",
+      "rationale": "Hathora was acquired by Fireworks AI (announced 4 Mar 2026) and wound down its gaming-infrastructure business, per a joint Nitrado/Hathora press release that quotes Hathora's decision to 'wind down gaming operations' and names Nitrado's GameFabric as the migration path for customers (Splitgate 2, Stormgate, Predecessor). hathora.dev now permanently 301-redirects to gamefabric.com, confirmed by direct fetch this run. Reputable press (GamesBeat, PC Gamer) reports customer support ran through 5 May 2026, which has already passed as of this research date, so the service should likely be marked sunset/discontinued rather than active.",
+      "source_urls": [
+        "https://hathora.dev/",
+        "https://www.gamespress.com/Nitrado-and-Hathora-collaborate-on-customer-transition-to-GameFabric"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "checked_active": [
+    {
+      "slug": "firebase",
+      "source_urls": [
+        "https://firebase.google.com/"
+      ],
+      "note": "Firebase homepage loads normally and lists current Build/Run/Extensions/SDKs sections; no deprecation notice.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "hetzner-volumes",
+      "source_urls": [
+        "https://docs.hetzner.com/cloud/volumes/overview"
+      ],
+      "note": "Docs page serves with a 2026 footer but its content shows a 2023-08-01 last-updated date; recommend re-checking current volume limits against the Hetzner Console.",
+      "confidence": "low"
+    },
+    {
+      "slug": "stacktape",
+      "source_urls": [
+        "https://stacktape.com/"
+      ],
+      "note": "Official site loads with late-2026 benchmark and cost-report dates and current MCP/CLI documentation links; appears actively maintained.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "ovhcloud",
+      "source_urls": [
+        "https://us.ovhcloud.com/"
+      ],
+      "note": "ovhcloud.com now redirects to us.ovhcloud.com (regional redirect); that page is live with a 2026 copyright and a current limited-time offer banner.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "turso",
+      "source_urls": [
+        "https://turso.tech/"
+      ],
+      "note": "Official site loads with working docs/GitHub/blog/pricing links and a current feature list; no explicit date shown to confirm recency precisely.",
+      "confidence": "low"
+    },
+    {
+      "slug": "flux",
+      "source_urls": [
+        "https://runonflux.com/"
+      ],
+      "note": "runonflux.com loads with a 2026 copyright and May-2026 network stats, and lists current Hermes AI Agent Hosting and OpenClaw Hosting offerings.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "vercel-sandbox",
+      "source_urls": [
+        "https://vercel.com/docs/vercel-sandbox"
+      ],
+      "note": "Official docs page confirms Vercel Sandbox is active, with a 2026-09-22 last_updated metadata field and current SDK, CLI, and pricing documentation.",
+      "confidence": "high"
+    },
+    {
+      "slug": "akamai-functions",
+      "source_urls": [
+        "https://www.akamai.com/"
+      ],
+      "note": "akamai.com lists 'Akamai Functions' once under Cloud Computing > Serverless; could not confirm any Fermyon branding link from this page (catalog already marks this entry 'transitioning').",
+      "confidence": "low"
+    },
+    {
+      "slug": "vercel",
+      "source_urls": [
+        "https://vercel.com/"
+      ],
+      "note": "vercel.com homepage shows November-2026 metadata and a current product list (Agent, Sandbox, AI Gateway); clearly active.",
+      "confidence": "high"
+    },
+    {
+      "slug": "coreweave",
+      "source_urls": [
+        "https://www.coreweave.com/"
+      ],
+      "note": "coreweave.com promotes a GTC 2026 'CoreWeave Forge' launch and a current product nav (Forge, ARIA, Mission Control); actively maintained.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "dokploy",
+      "source_urls": [
+        "https://dokploy.com/"
+      ],
+      "note": "dokploy.com shows a 2026 copyright and a 'Dokploy Cloud' launch banner with current docs, blog, and careers links.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "azure-functions",
+      "source_urls": [
+        "https://azure.microsoft.com/products/functions"
+      ],
+      "note": "Official Azure Functions page is current, citing a 2028 Linux Consumption retirement notice and current AI/MCP and Durable Functions features.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "surge",
+      "source_urls": [
+        "https://surge.sh/"
+      ],
+      "note": "surge.sh shows a 2026 footer, a live CLI install command, current pricing tiers, and npm install stats; confirmed active.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "piku",
+      "source_urls": [
+        "https://piku.github.io/"
+      ],
+      "note": "piku.github.io explicitly labels the project STABLE and actively maintained, though it shows no recent dated release notes to pin down exact recency.",
+      "confidence": "low"
+    },
+    {
+      "slug": "northflank-byoc",
+      "source_urls": [
+        "https://northflank.com/product/bring-your-own-cloud"
+      ],
+      "note": "northflank.com/product/bring-your-own-cloud shows a 2026 copyright and a current product nav (Sandboxes, Cloud agents, GPU workloads, changelog).",
+      "confidence": "medium"
+    },
+    {
+      "slug": "cloudflare-pages",
+      "source_urls": [
+        "https://pages.cloudflare.com/"
+      ],
+      "note": "pages.cloudflare.com now 301-redirects to cloudflare.com/products/pages, which is live and describes the product; the service is active, just consolidated under the main cloudflare.com domain.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "aws-elastic-beanstalk",
+      "source_urls": [
+        "https://aws.amazon.com/elasticbeanstalk/"
+      ],
+      "note": "Official AWS Elastic Beanstalk page is current, describing a newer Amazon-EKS-based Cluster Mode alongside the classic EC2 mode, with a 2026 copyright.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "restate-cloud",
+      "source_urls": [
+        "https://restate.dev/cloud"
+      ],
+      "note": "restate.dev/cloud shows a 2026 copyright, a new 'Restate Harness' launch banner, and current BYOC and usage-based pricing details.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "pagely",
+      "source_urls": [
+        "https://pagely.com/"
+      ],
+      "note": "pagely.com loads with live pricing and status-page links, but the footer copyright reads 2009-2024 while a featured blog post is dated mid-2026, so recency is ambiguous from this page alone.",
+      "confidence": "low"
+    },
+    {
+      "slug": "exoscale",
+      "source_urls": [
+        "https://www.exoscale.com/"
+      ],
+      "note": "exoscale.com shows a 2026 copyright and several 'New' product banners (Dedicated Inference, Archival Storage, VPC, KMS); clearly active.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "cloud-66",
+      "source_urls": [
+        "https://www.cloud66.com/"
+      ],
+      "note": "cloud66.com shows a 2026 copyright, a live sign-up/sign-in flow, and current documentation, status, and changelog links.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "github-pages",
+      "source_urls": [
+        "https://pages.github.com/"
+      ],
+      "note": "pages.github.com describes the current service and links to live GitHub documentation and status pages; footer copyright reads 2025 but content otherwise reads current.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "vercel-functions",
+      "source_urls": [
+        "https://vercel.com/docs/functions"
+      ],
+      "note": "Official Vercel Functions docs page is current, with a 2026-09-03 last_updated field and up-to-date runtime and pricing documentation.",
+      "confidence": "high"
+    },
+    {
+      "slug": "amazon-eks",
+      "source_urls": [
+        "https://aws.amazon.com/eks/"
+      ],
+      "note": "Official Amazon EKS page is current, referencing 2026 re:Invent content, EKS Auto Mode, and EKS Hybrid Nodes, with a 2026 copyright.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "anyscale",
+      "source_urls": [
+        "https://www.anyscale.com/"
+      ],
+      "note": "anyscale.com shows a 2026 copyright and a current 'KubeRay Connect' free-trial launch banner with live workload case studies.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "cloudflare-sandbox",
+      "source_urls": [
+        "https://developers.cloudflare.com/sandbox/"
+      ],
+      "note": "developers.cloudflare.com/sandbox shows a 2026-09-30 dateModified and describes the current @cloudflare/sandbox package plus a scheduling-policy public beta.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "elestio",
+      "source_urls": [
+        "https://elest.io/"
+      ],
+      "note": "elest.io shows a 2026 copyright, current AI-agent (Claude Code, Codex, Cursor) integrations, and live pricing/status links.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "apache-openwhisk",
+      "source_urls": [
+        "https://openwhisk.apache.org/"
+      ],
+      "note": "openwhisk.apache.org loads with a 'Copyright 2016-present' footer and links to active GitHub and Slack channels, but shows no dated release info to confirm recent activity precisely.",
+      "confidence": "low"
+    },
+    {
+      "slug": "azure-app-service",
+      "source_urls": [
+        "https://azure.microsoft.com/products/app-service"
+      ],
+      "note": "Official Azure App Service page is current, promoting a new 'Premium v4' plan and citing an August-2025 Gartner Magic Quadrant report.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "aws-amplify-hosting",
+      "source_urls": [
+        "https://aws.amazon.com/amplify/hosting/"
+      ],
+      "note": "Official AWS Amplify Hosting page is current, with a 2026 copyright and references to re:Invent 2026 and the 2026 Gartner Magic Quadrant.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "codesandbox",
+      "source_urls": [
+        "https://codesandbox.io/"
+      ],
+      "note": "codesandbox.io is live with a 2026 copyright; it now carries a banner stating it is part of Together AI (see the related parent_slug update proposal).",
+      "confidence": "medium"
+    },
+    {
+      "slug": "azure-playfab",
+      "source_urls": [
+        "https://playfab.com/"
+      ],
+      "note": "playfab.com now serves a redirect stub pointing to Microsoft's developer.microsoft.com PlayFab page, which is itself live and references a March-2026 GDC announcement.",
+      "confidence": "low"
+    },
+    {
+      "slug": "hasura-cloud",
+      "source_urls": [
+        "https://hasura.io/cloud"
+      ],
+      "note": "hasura.io/cloud rendered Hasura's general 2026 homepage rather than Cloud-specific content, now emphasizing DDN/PromptQL branding; recommend a reviewer double-check whether 'Hasura Cloud' naming is still current.",
+      "confidence": "low"
+    },
+    {
+      "slug": "zerops",
+      "source_urls": [
+        "https://zerops.io/"
+      ],
+      "note": "zerops.io shows a 2026 copyright and November-2026 blog posts; the Platform product is live while Mate and Box remain marked 'Soon'.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "daytona",
+      "source_urls": [
+        "https://www.daytona.io/"
+      ],
+      "note": "daytona.io shows a 2026 copyright and a current feature list (Computer Use sandboxes, Startup Program); appears active.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "gitlab-pages",
+      "source_urls": [
+        "https://docs.gitlab.com/user/project/pages/"
+      ],
+      "note": "docs.gitlab.com GitLab Pages page is current, referencing GitLab 17.6-17.11 changes, though it shows no version pin confirming it matches the very latest release.",
+      "confidence": "low"
+    }
+  ]
+}
