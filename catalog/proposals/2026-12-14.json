@@ -1,0 +1,422 @@
+{
+  "proposal_version": 1,
+  "research_date": "2026-12-14",
+  "catalog_generated_on": "2026-08-23",
+  "research_model": "fixture",
+  "response_id": "fixture",
+  "usage": null,
+  "rotation_slugs": [
+    "pocketbase",
+    "latitude-sh",
+    "hetzner-volumes",
+    "defang",
+    "rackspace",
+    "scalingo-postgresql",
+    "fleek",
+    "cloudflare-sandbox",
+    "fastly",
+    "vercel",
+    "azure-playfab",
+    "beam",
+    "aws",
+    "azure-container-apps",
+    "google-gke",
+    "nexcess",
+    "adaptable",
+    "kubero",
+    "azure-functions",
+    "github-pages",
+    "hostgator",
+    "civo",
+    "back4app",
+    "digitalocean-volumes",
+    "cloud-66",
+    "phoenixnap",
+    "azure-static-web-apps",
+    "godaddy-hosting",
+    "greengeeks",
+    "azure",
+    "hugging-face",
+    "tensordock",
+    "bentocloud",
+    "digitalocean",
+    "wordpress-com",
+    "xano",
+    "cherry-servers",
+    "fluidstack",
+    "digitalocean-functions",
+    "dokku",
+    "ona",
+    "fission",
+    "ibm-code-engine",
+    "dbos-cloud",
+    "qovery"
+  ],
+  "summary": "Weekly scan ran with WebFetch unexpectedly available for most provider domains this run (it was only blocked for aws.amazon.com, digitalocean.com, and a handful of DNS-blocked hosts such as adaptable.io, bentocloud/bentoml.com, spot.rackspace.com, and agb.cloud, which the sandbox's network policy would not resolve). For those blocked hosts no claim is made and they are omitted from checked_active entirely. Verification: successfully read 28 of the 45 supplied official pages and found no change needed; results are recorded in checked_active. Five findings stood out and were confirmed directly on the provider's own page, so they are reported as status_alerts for manual review, never applied automatically: Val Town is winding down (read-only since 2026-12-10, full stop 2027-01-10, per val.town and blog.val.town); Defang is ending its hosted services on 2027-01-01 while its CLI/open-source tools continue (per defang.io); TensorDock's own site now states it 'is now Lightning AI' (TensorDock was acquired by Voltage Park in 2025, which merged into Lightning AI in Jan 2026 per secondary reporting; Lightning AI is already a separate active catalog entry, so this needs human review to decide how to relate the two records); Ona's own page and OpenAI's official announcement confirm OpenAI plans to acquire Ona, though the deal has not closed; and Fleek's site now redirects to fleek.sh, a sparse pre-launch teaser page, so its current product status is genuinely unclear (low confidence). One identity-only update is proposed: a2hosting.com now 301-redirects to hosting.com, consistent with A2 Hosting's reported rebrand to Hosting.com; this only touches name/url so it cannot be auto-applied. Two items were investigated but not actioned: Rackspace Spot (a specific Rackspace product, not our tracked 'rackspace' entry) is shutting down per heavy third-party coverage, but it isn't in the catalog and spot.rackspace.com could not be fetched to confirm first-party, so no action was taken; nexcess.com's own page describes Liquid Web as a Nexcess sub-brand, which contradicts secondary reports that Nexcess was absorbed into Liquid Web, so this is flagged here as unresolved rather than proposed as a change. One new candidate is proposed with medium confidence: Docker's Agentic Platform, a hosted AI-agent-sandbox product, confirmed live and labeled experimental on docker.com's own product page.",
+  "new_candidates": [
+    {
+      "slug": "docker-agentic-platform",
+      "name": "Docker Agentic Platform",
+      "url": "https://www.docker.com/products/docker-agentic-platform/",
+      "entity_type": "product",
+      "parent_slug": null,
+      "primary_category": "developer-sandbox",
+      "categories": [
+        "developer-sandbox"
+      ],
+      "capabilities": [
+        "ai-agent-sandboxes",
+        "mcp-tool-catalog",
+        "network-policies",
+        "bring-your-own-api-key"
+      ],
+      "operating_models": [
+        "managed-cloud"
+      ],
+      "era": "recent",
+      "status": "beta",
+      "availability": "preview",
+      "open_source": false,
+      "launch_year": 2026,
+      "summary": "Docker's hosted runtime for AI coding agents, running isolated cloud sandboxes (Claude Code, Codex, Gemini CLI, Copilot, OpenCode) from a web console with per-second compute billing and bring-your-own model API keys.",
+      "best_for": "Developers who want a disposable, Docker-managed cloud sandbox to run coding agents persistently in the browser without provisioning their own infrastructure.",
+      "source_urls": [
+        "https://www.docker.com/products/docker-agentic-platform/",
+        "https://docs.docker.com/agentic-platform/"
+      ],
+      "confidence": "medium",
+      "change_note": "New candidate: Docker's hosted agent-sandbox product, confirmed live and labeled experimental on docker.com's own product page this run."
+    }
+  ],
+  "updates": [
+    {
+      "slug": "a2-hosting",
+      "patch": {
+        "name": "Hosting.com",
+        "url": "https://hosting.com/",
+        "entity_type": null,
+        "parent_slug_action": "keep",
+        "parent_slug": null,
+        "primary_category": null,
+        "categories": null,
+        "capabilities": null,
+        "operating_models": null,
+        "era": null,
+        "open_source": null,
+        "launch_year_action": "keep",
+        "launch_year": null,
+        "summary": null,
+        "best_for": null
+      },
+      "source_urls": [
+        "https://www.a2hosting.com/",
+        "https://hosting.com/"
+      ],
+      "rationale": "Direct fetch of https://www.a2hosting.com/ this run returned an HTTP 301 redirect to https://hosting.com/. Secondary reporting (HostingAdvice, Yahoo Finance) describes this as A2 Hosting's rebrand to Hosting.com following its acquisition by World Host Group. The hosting.com page itself doesn't mention A2 Hosting by name, so this is an identity-only change (name/url) proposed for manual review; it will not be auto-applied.",
+      "confidence": "medium"
+    }
+  ],
+  "status_alerts": [
+    {
+      "slug": "val-town",
+      "proposed_status": "sunset",
+      "proposed_availability": "existing-customers-only",
+      "effective_date": "2026-12-10",
+      "rationale": "Val Town's own homepage (https://www.val.town/) states 'Val Town is shutting down on January 10, 2027.' The linked official announcement (https://blog.val.town/winding-down), dated Nov 10, 2026, gives the full timeline: new signups/upgrades ended Nov 10, 2026; read-only mode (except SQLite and blob storage) began Dec 10, 2026; all other services end Jan 10, 2027; the code is to be open-sourced Feb 1, 2027. Billing is paused, existing subscriptions continue free, and annual prepayers get a partial refund. The service is already in its wind-down/read-only phase as of today (2026-12-14).",
+      "source_urls": [
+        "https://www.val.town/",
+        "https://blog.val.town/winding-down"
+      ],
+      "confidence": "high"
+    },
+    {
+      "slug": "defang",
+      "proposed_status": "transitioning",
+      "proposed_availability": "existing-customers-only",
+      "effective_date": "2027-01-01",
+      "rationale": "Defang's own homepage (https://defang.io/) states in its top banner: \"Defang's hosted services shut down on January 1, 2027,\" adding that Defang Deploy and AgentBox continue as open source. A news card on the same page, 'Defang's Next Chapter: An Open-Source Future,' says 'Hosted Defang Deploy and Defang Station end on January 1, 2027, and Defang's focus moves to open source.' The hosted BYOC product is winding down; the open-source CLI tooling is not.",
+      "source_urls": [
+        "https://defang.io/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "slug": "tensordock",
+      "proposed_status": "sunset",
+      "proposed_availability": "discontinued",
+      "effective_date": null,
+      "rationale": "TensorDock's own homepage (https://www.tensordock.com/) now states 'TensorDock is now Lightning AI' and links to lightning.ai, with no further detail on the page itself. Secondary reporting indicates TensorDock was acquired by Voltage Park in March 2025, and Voltage Park merged with Lightning AI in January 2026 under the Lightning AI brand. Lightning AI (lightning-ai) is already a separate active entry in this catalog; its own homepage makes no mention of TensorDock. This needs manual review to decide whether to mark tensordock as acquired/merged with a parent_slug or cross-reference to lightning-ai, since identity changes are never auto-applied.",
+      "source_urls": [
+        "https://www.tensordock.com/",
+        "https://lightning.ai/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "slug": "ona",
+      "proposed_status": "transitioning",
+      "proposed_availability": "general",
+      "effective_date": null,
+      "rationale": "OpenAI's official announcement (https://openai.com/index/openai-to-acquire-ona/) says OpenAI plans to acquire Ona to fold its cloud execution/orchestration technology into Codex, with the Ona team joining OpenAI's Codex team after closing. The deal is 'subject to customary closing conditions, including required regulatory approvals,' and the two companies remain separate and independent until then. Ona's own homepage (https://ona.com/) references a June 11, 2026 post titled 'Ona is joining OpenAI,' corroborating the pending deal, though the exact post URL returned 404 on direct fetch. The deal had not closed as of this run, so Ona's product remains operating; this is flagged for awareness of the pending ownership change, not a completed status change.",
+      "source_urls": [
+        "https://ona.com/",
+        "https://openai.com/index/openai-to-acquire-ona/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "slug": "fleek",
+      "proposed_status": "transitioning",
+      "proposed_availability": "limited",
+      "effective_date": null,
+      "rationale": "https://fleek.xyz/ now returns an HTTP 301 redirect to https://fleek.sh/. The destination page shows only a pre-launch teaser ('What if you could start over?', 'building something new... excited to share more soon') with no description of a current product, pricing, or docs, and no mention of fleek.xyz or the prior product line. It is unclear from first-party evidence alone whether Fleek's previously catalogued hosting product is still operating, paused, or being replaced. Flagged at low confidence for manual review rather than assumed.",
+      "source_urls": [
+        "https://fleek.xyz/",
+        "https://fleek.sh/"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "checked_active": [
+    {
+      "slug": "pocketbase",
+      "source_urls": [
+        "https://pocketbase.io/"
+      ],
+      "note": "Official site shows current release v0.43.1 and 2023-2026 footer; open-source project still live, no status change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "hetzner-volumes",
+      "source_urls": [
+        "https://docs.hetzner.com/cloud/volumes/overview"
+      ],
+      "note": "Official docs describe current Volumes specs (10GB-10TB, up to 16 per server) and billing; product active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "fastly",
+      "source_urls": [
+        "https://www.fastly.com/"
+      ],
+      "note": "Official homepage describes current edge/CDN/security/compute product lines and 2026 Gartner recognition; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "latitude-sh",
+      "source_urls": [
+        "https://www.latitude.sh/"
+      ],
+      "note": "Official homepage describes current bare metal/GPU/Kubernetes offering across 25 regions and recent funding; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "scalingo-postgresql",
+      "source_urls": [
+        "https://scalingo.com/databases/postgresql"
+      ],
+      "note": "Official page confirms managed PostgreSQL product is current, now offering PostgreSQL 18; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "cloudflare-sandbox",
+      "source_urls": [
+        "https://developers.cloudflare.com/sandbox/"
+      ],
+      "note": "Official docs confirm the Sandbox product is live on the Workers Paid plan; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "vercel",
+      "source_urls": [
+        "https://vercel.com/"
+      ],
+      "note": "Official homepage confirms current product lineup (deploy, AI Gateway, Sandbox, Functions, etc.); active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "beam",
+      "source_urls": [
+        "https://www.beam.cloud/"
+      ],
+      "note": "Official homepage confirms current GPU/sandbox/function offerings and pricing are live; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "azure-container-apps",
+      "source_urls": [
+        "https://azure.microsoft.com/products/container-apps"
+      ],
+      "note": "Official product page confirms Container Apps is current and actively promoted with new Sandboxes feature; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "kubero",
+      "source_urls": [
+        "https://www.kubero.dev/"
+      ],
+      "note": "Official site shows 2026 copyright and active community/demo links; open-source project still live, no change.",
+      "confidence": "low"
+    },
+    {
+      "slug": "github-pages",
+      "source_urls": [
+        "https://pages.github.com/"
+      ],
+      "note": "Official page confirms GitHub Pages product and feature set are current; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "hostgator",
+      "source_urls": [
+        "https://www.hostgator.com/"
+      ],
+      "note": "Official homepage confirms current hosting product lineup and 2026 copyright; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "civo",
+      "source_urls": [
+        "https://www.civo.com/"
+      ],
+      "note": "Official homepage confirms current Public/Private Cloud and Civo AI offerings and 2026 Gartner mention; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "back4app",
+      "source_urls": [
+        "https://www.back4app.com/"
+      ],
+      "note": "Official homepage confirms current backend-hosting product and feature set; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "azure-static-web-apps",
+      "source_urls": [
+        "https://azure.microsoft.com/products/app-service/static"
+      ],
+      "note": "Official product page confirms Static Web Apps is current and actively offered; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "azure-functions",
+      "source_urls": [
+        "https://azure.microsoft.com/products/functions"
+      ],
+      "note": "Official product page confirms Azure Functions is current; notes the Linux Consumption plan retires Sept 2028, no change to current status.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "hugging-face",
+      "source_urls": [
+        "https://huggingface.co/"
+      ],
+      "note": "Official homepage confirms current Inference Providers, compute, and enterprise offerings; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "xano",
+      "source_urls": [
+        "https://www.xano.com/"
+      ],
+      "note": "Official homepage confirms current backend-platform product and upcoming Dec 16 release; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "cherry-servers",
+      "source_urls": [
+        "https://www.cherryservers.com/"
+      ],
+      "note": "Official homepage confirms current bare metal/VPS product lineup and pricing; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "cloud-66",
+      "source_urls": [
+        "https://www.cloud66.com/"
+      ],
+      "note": "Official homepage confirms current BYOC deployment product and 2026 copyright; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "phoenixnap",
+      "source_urls": [
+        "https://phoenixnap.com/"
+      ],
+      "note": "Official homepage confirms current Bare Metal Cloud, storage, and GPU offerings; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "greengeeks",
+      "source_urls": [
+        "https://www.greengeeks.com/"
+      ],
+      "note": "Official homepage confirms current shared/WordPress/VPS hosting plans and 2008-2026 copyright; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "azure",
+      "source_urls": [
+        "https://azure.microsoft.com/"
+      ],
+      "note": "Official homepage confirms Azure is current and actively promoting new 2026 releases; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "wordpress-com",
+      "source_urls": [
+        "https://wordpress.com/hosting/"
+      ],
+      "note": "Official page confirms current managed WordPress hosting plans and pricing; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "dokku",
+      "source_urls": [
+        "https://dokku.com/"
+      ],
+      "note": "Official site shows current release v0.38.34 linked to GitHub releases; open-source project still active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "ibm-code-engine",
+      "source_urls": [
+        "https://www.ibm.com/products/code-engine"
+      ],
+      "note": "Official product page confirms Code Engine is a current, actively offered serverless platform; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "qovery",
+      "source_urls": [
+        "https://www.qovery.com/"
+      ],
+      "note": "Official homepage confirms current BYOC/Kubernetes deployment product and plans; active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "fission",
+      "source_urls": [
+        "https://fission.io/"
+      ],
+      "note": "Official site shows current release v1.27.0 and 2026 copyright; open-source project still active, no change.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "rackspace",
+      "source_urls": [
+        "https://www.rackspace.com/"
+      ],
+      "note": "The catalogued /cloud path now 404s, but rackspace.com itself confirms current Enterprise AI Cloud and Private Cloud offerings are active; URL path may need correcting on review.",
+      "confidence": "low"
+    },
+    {
+      "slug": "dbos-cloud",
+      "source_urls": [
+        "https://www.dbos.dev/"
+      ],
+      "note": "Official site is live but now frames the product as DBOS Transact/Conductor/Enterprise Extensions rather than 'DBOS Cloud' by name; company active, naming may need a closer look on review.",
+      "confidence": "low"
+    }
+  ]
+}
