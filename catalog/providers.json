@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_name": "DeployIndex",
-  "generated_on": "2026-08-23",
+  "generated_on": "2026-12-14",
   "methodology": "Seed inventory. Entries become verified through reviewed weekly research proposals.",
   "category_labels": {
     "hyperscale-cloud": "Hyperscale cloud",
@@ -53,11 +53,12 @@
       "summary": "Shared, managed WordPress, VPS, dedicated, and reseller hosting.",
       "best_for": "Managed CMS, agency, ecommerce, and conventional website hosting.",
       "source_urls": [
-        "https://www.a2hosting.com/"
+        "https://www.a2hosting.com/",
+        "https://hosting.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Direct fetch of https://www.a2hosting.com/ this run returned an HTTP 301 redirect to https://hosting.com/. Secondary reporting (HostingAdvice, Yahoo Finance) describes this as A2 Hosting's rebrand to Hosting.com following its acquisition by World Host Group. The hosting.com page itself doesn't mention A2 Hosting by name, so this is an identity-only change (name/url) proposed for manual review; it will not be auto-applied."
     },
     {
       "slug": "acquia",
@@ -1195,9 +1196,9 @@
       "source_urls": [
         "https://azure.microsoft.com/products/container-apps"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official product page confirms Container Apps is current and actively promoted with new Sandboxes feature; active, no change."
     },
     {
       "slug": "azure-functions",
@@ -1229,9 +1230,9 @@
       "source_urls": [
         "https://azure.microsoft.com/products/functions"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official product page confirms Azure Functions is current; notes the Linux Consumption plan retires Sept 2028, no change to current status."
     },
     {
       "slug": "azure-aks",
@@ -1365,9 +1366,9 @@
       "source_urls": [
         "https://azure.microsoft.com/products/app-service/static"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official product page confirms Static Web Apps is current and actively offered; active, no change."
     },
     {
       "slug": "back4app",
@@ -1400,9 +1401,9 @@
       "source_urls": [
         "https://www.back4app.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms current backend-hosting product and feature set; active, no change."
     },
     {
       "slug": "back4app-containers",
@@ -1579,9 +1580,9 @@
       "source_urls": [
         "https://www.beam.cloud/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms current GPU/sandbox/function offerings and pricing are live; active, no change."
     },
     {
       "slug": "bentocloud",
@@ -1929,9 +1930,9 @@
       "source_urls": [
         "https://www.cherryservers.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms current bare metal/VPS product lineup and pricing; active, no change."
     },
     {
       "slug": "civo",
@@ -1962,9 +1963,9 @@
       "source_urls": [
         "https://www.civo.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms current Public/Private Cloud and Civo AI offerings and 2026 Gartner mention; active, no change."
     },
     {
       "slug": "civo-kubernetes",
@@ -2098,9 +2099,9 @@
       "source_urls": [
         "https://www.cloud66.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms current BYOC deployment product and 2026 copyright; active, no change."
     },
     {
       "slug": "cloud-foundry",
@@ -2318,9 +2319,9 @@
       "source_urls": [
         "https://developers.cloudflare.com/sandbox/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official docs confirm the Sandbox product is live on the Workers Paid plan; active, no change."
     },
     {
       "slug": "cloudflare-workers",
@@ -3309,6 +3310,41 @@
       "change_note": "Initial catalog seed; awaiting source-by-source verification."
     },
     {
+      "slug": "docker-agentic-platform",
+      "name": "Docker Agentic Platform",
+      "url": "https://www.docker.com/products/docker-agentic-platform/",
+      "entity_type": "product",
+      "parent_slug": null,
+      "primary_category": "developer-sandbox",
+      "categories": [
+        "developer-sandbox"
+      ],
+      "capabilities": [
+        "ai-agent-sandboxes",
+        "mcp-tool-catalog",
+        "network-policies",
+        "bring-your-own-api-key"
+      ],
+      "operating_models": [
+        "managed-cloud"
+      ],
+      "era": "recent",
+      "status": "beta",
+      "availability": "preview",
+      "open_source": false,
+      "launch_year": 2026,
+      "featured": false,
+      "summary": "Docker's hosted runtime for AI coding agents, running isolated cloud sandboxes (Claude Code, Codex, Gemini CLI, Copilot, OpenCode) from a web console with per-second compute billing and bring-your-own model API keys.",
+      "best_for": "Developers who want a disposable, Docker-managed cloud sandbox to run coding agents persistently in the browser without provisioning their own infrastructure.",
+      "source_urls": [
+        "https://www.docker.com/products/docker-agentic-platform/",
+        "https://docs.docker.com/agentic-platform/"
+      ],
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "New candidate: Docker's hosted agent-sandbox product, confirmed live and labeled experimental on docker.com's own product page this run."
+    },
+    {
       "slug": "dokku",
       "name": "Dokku",
       "url": "https://dokku.com/",
@@ -3338,9 +3374,9 @@
       "source_urls": [
         "https://dokku.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official site shows current release v0.38.34 linked to GitHub releases; open-source project still active, no change."
     },
     {
       "slug": "dokploy",
@@ -3810,9 +3846,9 @@
       "source_urls": [
         "https://www.fastly.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage describes current edge/CDN/security/compute product lines and 2026 Gartner recognition; active, no change."
     },
     {
       "slug": "fastly-compute",
@@ -4020,9 +4056,9 @@
       "source_urls": [
         "https://fission.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official site shows current release v1.27.0 and 2026 copyright; open-source project still active, no change."
     },
     {
       "slug": "fleek",
@@ -4423,9 +4459,9 @@
       "source_urls": [
         "https://pages.github.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official page confirms GitHub Pages product and feature set are current; active, no change."
     },
     {
       "slug": "gitlab",
@@ -4904,9 +4940,9 @@
       "source_urls": [
         "https://www.greengeeks.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms current shared/WordPress/VPS hosting plans and 2008-2026 copyright; active, no change."
     },
     {
       "slug": "hasura-cloud",
@@ -5173,9 +5209,9 @@
       "source_urls": [
         "https://docs.hetzner.com/cloud/volumes/overview"
       ],
-      "last_verified": "2026-08-30",
+      "last_verified": "2026-12-14",
       "confidence": "high",
-      "change_note": "Added while extending the pricing dataset to block storage; the catalog listed the parent clouds but none of their volume products."
+      "change_note": "Official docs describe current Volumes specs (10GB-10TB, up to 16 per server) and billing; product active, no change."
     },
     {
       "slug": "hostgator",
@@ -5206,9 +5242,9 @@
       "source_urls": [
         "https://www.hostgator.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms current hosting product lineup and 2026 copyright; active, no change."
     },
     {
       "slug": "hostinger",
@@ -5316,9 +5352,9 @@
       "source_urls": [
         "https://huggingface.co/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms current Inference Providers, compute, and enterprise offerings; active, no change."
     },
     {
       "slug": "hugging-face-inference-endpoints",
@@ -5468,9 +5504,9 @@
       "source_urls": [
         "https://www.ibm.com/products/code-engine"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official product page confirms Code Engine is a current, actively offered serverless platform; active, no change."
     },
     {
       "slug": "ibm-kubernetes",
@@ -5990,9 +6026,9 @@
       "source_urls": [
         "https://www.latitude.sh/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage describes current bare metal/GPU/Kubernetes offering across 25 regions and recent funding; active, no change."
     },
     {
       "slug": "leapcell",
@@ -6211,9 +6247,9 @@
       "source_urls": [
         "https://azure.microsoft.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms Azure is current and actively promoting new 2026 releases; active, no change."
     },
     {
       "slug": "modal",
@@ -7235,9 +7271,9 @@
       "source_urls": [
         "https://phoenixnap.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms current Bare Metal Cloud, storage, and GPU offerings; active, no change."
     },
     {
       "slug": "piku",
@@ -7370,9 +7406,9 @@
       "source_urls": [
         "https://pocketbase.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official site shows current release v0.43.1 and 2023-2026 footer; open-source project still live, no status change."
     },
     {
       "slug": "porter",
@@ -7549,9 +7585,9 @@
       "source_urls": [
         "https://www.qovery.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms current BYOC/Kubernetes deployment product and plans; active, no change."
     },
     {
       "slug": "rackspace",
@@ -8200,7 +8236,7 @@
       "open_source": false,
       "launch_year": null,
       "featured": false,
-      "last_verified": "2026-08-30",
+      "last_verified": "2026-12-14",
       "confidence": "high",
       "slug": "scalingo-postgresql",
       "name": "Scalingo for PostgreSQL",
@@ -8210,7 +8246,7 @@
       "source_urls": [
         "https://scalingo.com/databases/postgresql"
       ],
-      "change_note": "Added from the official product page during a review of PostgreSQL hosting coverage."
+      "change_note": "Official page confirms managed PostgreSQL product is current, now offering PostgreSQL 18; active, no change."
     },
     {
       "slug": "seenode",
@@ -9173,9 +9209,9 @@
       "source_urls": [
         "https://vercel.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms current product lineup (deploy, AI Gateway, Sandbox, Functions, etc.); active, no change."
     },
     {
       "slug": "vercel-functions",
@@ -9377,9 +9413,9 @@
       "source_urls": [
         "https://wordpress.com/hosting/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official page confirms current managed WordPress hosting plans and pricing; active, no change."
     },
     {
       "slug": "wp-engine",
@@ -9445,9 +9481,9 @@
       "source_urls": [
         "https://www.xano.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-14",
+      "confidence": "medium",
+      "change_note": "Official homepage confirms current backend-platform product and upcoming Dec 16 release; active, no change."
     },
     {
       "slug": "zaneops",

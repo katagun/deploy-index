@@ -1,0 +1,69 @@
+{
+  "added": [
+    "docker-agentic-platform"
+  ],
+  "updated": {
+    "a2-hosting": [
+      "source_urls"
+    ]
+  },
+  "verified": [
+    "pocketbase",
+    "hetzner-volumes",
+    "fastly",
+    "latitude-sh",
+    "scalingo-postgresql",
+    "cloudflare-sandbox",
+    "vercel",
+    "beam",
+    "azure-container-apps",
+    "github-pages",
+    "hostgator",
+    "civo",
+    "back4app",
+    "azure-static-web-apps",
+    "azure-functions",
+    "hugging-face",
+    "xano",
+    "cherry-servers",
+    "cloud-66",
+    "phoenixnap",
+    "greengeeks",
+    "azure",
+    "wordpress-com",
+    "dokku",
+    "ibm-code-engine",
+    "qovery",
+    "fission"
+  ],
+  "skipped_low_confidence": [
+    {
+      "kind": "checked_active",
+      "slug": "kubero"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "rackspace"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "dbos-cloud"
+    }
+  ],
+  "identity_changes_not_applied": [
+    {
+      "slug": "a2-hosting",
+      "fields": [
+        "name",
+        "url"
+      ]
+    }
+  ],
+  "status_alerts_not_applied": [
+    "val-town",
+    "defang",
+    "tensordock",
+    "ona",
+    "fleek"
+  ]
+}
