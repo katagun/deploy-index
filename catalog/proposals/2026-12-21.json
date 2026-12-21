@@ -1,0 +1,526 @@
+{
+  "proposal_version": 1,
+  "research_date": "2026-12-21",
+  "catalog_generated_on": "2026-08-23",
+  "research_model": "fixture",
+  "response_id": "fixture",
+  "usage": null,
+  "rotation_slugs": [
+    "hasura-cloud",
+    "cherry-servers",
+    "azure-managed-disks",
+    "qovery",
+    "rackspace",
+    "motherduck",
+    "akash-network",
+    "codesandbox",
+    "deno-deploy",
+    "cloudcannon",
+    "azure-playfab",
+    "crusoe-cloud",
+    "ibm-cloud",
+    "oracle-container-instances",
+    "amazon-eks",
+    "hostgator",
+    "zerops",
+    "cloud-foundry",
+    "google-cloud-functions",
+    "firebase-hosting",
+    "exoscale",
+    "gitlab",
+    "dreamhost",
+    "bunny-net",
+    "paperspace",
+    "alibaba-ack",
+    "bunny-magic-containers",
+    "ovhcloud",
+    "aws",
+    "back4app",
+    "neon",
+    "uncloud",
+    "beam",
+    "godaddy-hosting",
+    "tensordock",
+    "akamai-edgeworkers",
+    "runloop",
+    "digitalocean-managed-postgresql",
+    "together-ai",
+    "code-capsules",
+    "red-hat-openshift",
+    "hathora",
+    "azure-functions",
+    "hostinger",
+    "fleek"
+  ],
+  "summary": "Live web search plus direct first-party page reads (WebFetch) where the sandbox's egress proxy allowed it; most hyperscaler domains (aws.amazon.com, azure.microsoft.com, ibm.com, oracle.com, alibabacloud.com, digitalocean.com, godaddy.com) were blocked or returned errors and are NOT represented as verified. Four notable discontinuation/acquisition signals were confirmed via first-party redirects or official posts: Deno Deploy is being sunset (deno.com's own blog/banner) as the Deno team joins Cloudflare; TensorDock's own homepage now reads 'TensorDock is now Lightning AI' with no surviving product; Hathora's domain now 301-redirects to Nitrado's GameFabric, consistent with widely reported discontinuation after a Fireworks AI acquisition; and runloop.ai now 301-redirects to openai.com/codex with no independent Runloop site, though no first-party acquisition announcement naming Runloop could be located, so that one is medium confidence. CodeSandbox's own homepage/footer now states it 'is now part of Together AI,' proposed as a parent_slug update rather than a status alert since the brand still operates under its own domain. a2hosting.com now 301-redirects to hosting.com (which no longer mentions A2 Hosting by name), proposed as an identity update for manual review. Four new candidates were found and verified by reading their own official pages directly: Docker Sandboxes, CoreWeave Sandboxes, Bunny Sandbox, and Better Stack Cloud. 26 of the 45 weekly verification-batch records were re-confirmed active via a direct read of their own site; the remainder were left out because WebFetch was blocked, returned an error, or the page content was ambiguous (notably fleek.xyz now redirects to fleek.sh, whose content did not clearly confirm it is the same decentralized-hosting product, and hasura.io no longer mentions Hasura Cloud specifically) rather than guessed at. No pricing was collected, per scope.",
+  "new_candidates": [
+    {
+      "slug": "docker-sandboxes",
+      "name": "Docker Sandboxes",
+      "url": "https://www.docker.com/products/docker-sandboxes/",
+      "entity_type": "provider",
+      "parent_slug": null,
+      "primary_category": "developer-sandbox",
+      "categories": [
+        "developer-sandbox"
+      ],
+      "capabilities": [
+        "code-execution",
+        "microvm-isolation",
+        "cli",
+        "ai-agents"
+      ],
+      "operating_models": [
+        "managed-cloud"
+      ],
+      "era": "modern",
+      "status": "active",
+      "availability": "general",
+      "open_source": false,
+      "launch_year": 2026,
+      "summary": "Disposable microVM sandboxes, run locally for free or metered in Docker's cloud, for executing AI coding agents like Claude Code and Copilot with per-sandbox hardware isolation.",
+      "best_for": "Running unsupervised coding agents in a hardware-isolated sandbox with its own kernel and private Docker Engine, locally or in Docker-managed cloud.",
+      "source_urls": [
+        "https://www.docker.com/products/docker-sandboxes/"
+      ],
+      "confidence": "medium",
+      "change_note": "New candidate: Docker's own product page, read directly this run, describes a live local+cloud microVM sandbox product for AI coding agents."
+    },
+    {
+      "slug": "coreweave-sandboxes",
+      "name": "CoreWeave Sandboxes",
+      "url": "https://coreweave.com/products/coreweave-sandboxes",
+      "entity_type": "product",
+      "parent_slug": "coreweave",
+      "primary_category": "developer-sandbox",
+      "categories": [
+        "developer-sandbox",
+        "gpu-ai-cloud"
+      ],
+      "capabilities": [
+        "code-execution",
+        "microvm-isolation",
+        "reinforcement-learning",
+        "gpu"
+      ],
+      "operating_models": [
+        "managed-cloud"
+      ],
+      "era": "modern",
+      "status": "active",
+      "availability": "general",
+      "open_source": false,
+      "launch_year": 2026,
+      "summary": "Hardware-isolated microVM execution layer for agent tool use, evaluations, and reinforcement learning, running inside a customer's CoreWeave Kubernetes Service cluster or on CoreWeave-managed serverless capacity.",
+      "best_for": "Running untrusted agentic or RL workloads close to training and inference data already on CoreWeave infrastructure.",
+      "source_urls": [
+        "https://coreweave.com/products/coreweave-sandboxes"
+      ],
+      "confidence": "medium",
+      "change_note": "New candidate: CoreWeave's own product page, read directly this run, confirms a dedicated sandbox product for agentic/RL workloads."
+    },
+    {
+      "slug": "bunny-sandbox",
+      "name": "Bunny Sandbox",
+      "url": "https://bunny.net/docs/cli/commands/sandbox",
+      "entity_type": "product",
+      "parent_slug": "bunny-net",
+      "primary_category": "developer-sandbox",
+      "categories": [
+        "developer-sandbox"
+      ],
+      "capabilities": [
+        "code-execution",
+        "containers",
+        "cli",
+        "persistent-workspace"
+      ],
+      "operating_models": [
+        "managed-cloud"
+      ],
+      "era": "modern",
+      "status": "active",
+      "availability": "general",
+      "open_source": false,
+      "launch_year": 2026,
+      "summary": "Disposable gVisor-isolated cloud containers, built on bunny.net's Magic Containers, for running AI coding agents such as Claude Code via a CLI with a 10GB persistent workspace.",
+      "best_for": "Quick, disposable cloud sandboxes for AI coding agents to build and test code without touching local infrastructure.",
+      "source_urls": [
+        "https://bunny.net/docs/cli/commands/sandbox",
+        "https://bunny.net/blog/introducing-bunny-sandbox-a-disposable-room-where-ai-can-build/"
+      ],
+      "confidence": "medium",
+      "change_note": "New candidate: bunny.net's own docs and blog, both read directly this run, confirm a new Sandbox product announced July 16, 2026, built on Magic Containers."
+    },
+    {
+      "slug": "better-stack-cloud",
+      "name": "Better Stack Cloud",
+      "url": "https://betterstack.com/cloud",
+      "entity_type": "provider",
+      "parent_slug": null,
+      "primary_category": "cloud-vps",
+      "categories": [
+        "cloud-vps",
+        "managed-kubernetes",
+        "database-platform"
+      ],
+      "capabilities": [
+        "dedicated-servers",
+        "managed-kubernetes",
+        "managed-databases",
+        "observability",
+        "mcp-server"
+      ],
+      "operating_models": [
+        "managed-cloud"
+      ],
+      "era": "modern",
+      "status": "active",
+      "availability": "general",
+      "open_source": false,
+      "launch_year": 2026,
+      "summary": "A public cloud from observability company Better Stack, running on dedicated Dell hardware in Tier III data centers, with VPS-style servers, managed Kubernetes, managed databases, and built-in observability.",
+      "best_for": "Teams wanting budget-priced dedicated/VPS-style infrastructure bundled with managed Kubernetes, databases, and observability from one vendor.",
+      "source_urls": [
+        "https://betterstack.com/cloud"
+      ],
+      "confidence": "medium",
+      "change_note": "New candidate: Better Stack's own product page, read directly this run, confirms a public cloud launched December 1, 2026."
+    }
+  ],
+  "updates": [
+    {
+      "slug": "a2-hosting",
+      "patch": {
+        "name": "Hosting.com",
+        "url": "https://hosting.com/",
+        "entity_type": null,
+        "parent_slug_action": "keep",
+        "parent_slug": null,
+        "primary_category": null,
+        "categories": null,
+        "capabilities": null,
+        "operating_models": null,
+        "era": null,
+        "open_source": null,
+        "launch_year_action": "keep",
+        "launch_year": null,
+        "summary": null,
+        "best_for": null
+      },
+      "source_urls": [
+        "https://www.a2hosting.com/",
+        "https://hosting.com/"
+      ],
+      "rationale": "a2hosting.com now issues a 301 redirect straight to hosting.com, and the hosting.com homepage no longer mentions A2 Hosting by name anywhere, consistent with 2025 third-party reporting of a hosting.com/World Host Group rebrand absorbing A2 Hosting. Proposed as an identity (name/URL) change for manual review; per policy this is never auto-applied.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "codesandbox",
+      "patch": {
+        "name": null,
+        "url": null,
+        "entity_type": null,
+        "parent_slug_action": "set",
+        "parent_slug": "together-ai",
+        "primary_category": null,
+        "categories": null,
+        "capabilities": null,
+        "operating_models": null,
+        "era": null,
+        "open_source": null,
+        "launch_year_action": "keep",
+        "launch_year": null,
+        "summary": null,
+        "best_for": null
+      },
+      "source_urls": [
+        "https://codesandbox.io/"
+      ],
+      "rationale": "codesandbox.io's own homepage and footer state CodeSandbox 'is now part of Together AI' / 'CodeSandbox BV, a Together AI company,' tied to a joint announcement introducing the CodeSandbox SDK. The CodeSandbox brand and product keep operating on their own domain, so this is recorded as an ownership/parent change, not a status alert.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "tensordock",
+      "patch": {
+        "name": null,
+        "url": null,
+        "entity_type": null,
+        "parent_slug_action": "set",
+        "parent_slug": "lightning-ai",
+        "primary_category": null,
+        "categories": null,
+        "capabilities": null,
+        "operating_models": null,
+        "era": null,
+        "open_source": null,
+        "launch_year_action": "keep",
+        "launch_year": null,
+        "summary": null,
+        "best_for": null
+      },
+      "source_urls": [
+        "https://www.tensordock.com/"
+      ],
+      "rationale": "tensordock.com's own homepage now reads 'TensorDock is now Lightning AI' and links only to 'Go to Lightning AI,' with no surviving TensorDock product page, following the 2025 Voltage Park acquisition of TensorDock and Voltage Park's January 2026 merger into Lightning AI. Recording ownership via parent_slug; the companion status_alert covers whether the slug itself should move to sunset.",
+      "confidence": "medium"
+    }
+  ],
+  "status_alerts": [
+    {
+      "slug": "deno-deploy",
+      "proposed_status": "sunset",
+      "proposed_availability": "existing-customers-only",
+      "effective_date": null,
+      "rationale": "deno.com/deploy carries a banner reading 'Deno Deploy will be sunset in April 2027' linking to deno.com/blog/cloudflare (Oct 9, 2026), which explains the entire Deno team is joining Cloudflare, Deno Deploy will keep running for about six months with migration support for paying customers moving to Cloudflare Workers, and then shut down. Both pages are Deno's own first-party sources, read directly this run.",
+      "source_urls": [
+        "https://deno.com/deploy",
+        "https://deno.com/blog/cloudflare"
+      ],
+      "confidence": "high"
+    },
+    {
+      "slug": "tensordock",
+      "proposed_status": "sunset",
+      "proposed_availability": "discontinued",
+      "effective_date": null,
+      "rationale": "tensordock.com's own homepage, read directly this run, now reads only 'TensorDock is now Lightning AI' with a single 'Go to Lightning AI' link and no remaining TensorDock product content. Companion update proposes parent_slug=lightning-ai; this alert flags the status/availability change for manual review since status changes are never auto-applied.",
+      "source_urls": [
+        "https://www.tensordock.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "slug": "runloop",
+      "proposed_status": "sunset",
+      "proposed_availability": "discontinued",
+      "effective_date": null,
+      "rationale": "runloop.ai now returns an HTTP 301 redirect straight to openai.com/codex, with no independent Runloop site reachable at all; this first-party redirect was observed directly this run. No official acquisition announcement naming Runloop could be located via search, so the cause is unconfirmed and confidence is capped at medium-high; flagging for manual review rather than assuming full discontinuation detail.",
+      "source_urls": [
+        "https://runloop.ai/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "slug": "hathora",
+      "proposed_status": "sunset",
+      "proposed_availability": "discontinued",
+      "effective_date": null,
+      "rationale": "hathora.dev now returns an HTTP 301 redirect straight to gamefabric.com (Nitrado's product), with no surviving independent Hathora site; this first-party redirect was observed directly this run. It is consistent with widely reported (secondary-source) coverage that Hathora was acquired by Fireworks AI and discontinued its game-hosting business around March-May 2026, routing customers to Nitrado's GameFabric, but that backstory itself is not first-party confirmed.",
+      "source_urls": [
+        "https://hathora.dev/"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "checked_active": [
+    {
+      "slug": "cherry-servers",
+      "source_urls": [
+        "https://www.cherryservers.com/"
+      ],
+      "note": "cherryservers.com live today: lists Instant and Custom Dedicated Servers, a changelog, seven data-center locations, and a 2001-2026 copyright.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "qovery",
+      "source_urls": [
+        "https://www.qovery.com/"
+      ],
+      "note": "qovery.com live today: FAQ confirms Qovery operates as a BYOC platform that orchestrates deployments while compute/data stay in the customer's own AWS/GCP/Azure account; 2026 copyright.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "rackspace",
+      "source_urls": [
+        "https://www.rackspace.com/cloud"
+      ],
+      "note": "rackspace.com/cloud live today: lists current private-cloud and AMD Instinct GPU bare-metal/Kubernetes offerings with 24x7x365 managed ops and a 2026 copyright.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "motherduck",
+      "source_urls": [
+        "https://motherduck.com/"
+      ],
+      "note": "motherduck.com live today: describes itself as a serverless data warehouse on DuckDB with current pricing tiers and case studies.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "akash-network",
+      "source_urls": [
+        "https://akash.network/"
+      ],
+      "note": "akash.network live today: describes a live console for deploying containers on its decentralized compute marketplace; no page date shown.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "cloudcannon",
+      "source_urls": [
+        "https://cloudcannon.com/"
+      ],
+      "note": "cloudcannon.com live today: states 'CloudCannon builds and hosts your site (or BYO hosting)' with an active Hosting nav section.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "crusoe-cloud",
+      "source_urls": [
+        "https://www.crusoe.ai/cloud"
+      ],
+      "note": "crusoe.ai/cloud live today: lists current NVIDIA GB300/B300/H200 and AMD MI355X GPU options plus managed inference, with working login/signup links.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "hostgator",
+      "source_urls": [
+        "https://www.hostgator.com/"
+      ],
+      "note": "hostgator.com live today: advertises active managed WordPress and web hosting plans with a 2026 copyright footer.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "zerops",
+      "source_urls": [
+        "https://zerops.io/"
+      ],
+      "note": "zerops.io live today: active signup with free credits and current EU/US hosting; its newer 'Platform' product is marked public beta, worth a future look.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "cloud-foundry",
+      "source_urls": [
+        "https://www.cloudfoundry.org/"
+      ],
+      "note": "cloudfoundry.org live today: describes itself as an active open-source platform with current project teams (Korifi, OSBAPI, Paketo Buildpacks) and a 2026 copyright.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "exoscale",
+      "source_urls": [
+        "https://www.exoscale.com/"
+      ],
+      "note": "exoscale.com live today: lists current compute, managed Kubernetes, storage, networking, database, and AI offerings with a 2026 copyright.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "gitlab",
+      "source_urls": [
+        "https://gitlab.com/"
+      ],
+      "note": "gitlab.com redirects to about.gitlab.com, live today, referencing current release 19.7 and active CI/CD, security, and Duo Agent Platform offerings.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "dreamhost",
+      "source_urls": [
+        "https://www.dreamhost.com/"
+      ],
+      "note": "dreamhost.com live today: lists active WordPress and general web-hosting plans with current holiday pricing and a 2026 copyright.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "bunny-net",
+      "source_urls": [
+        "https://bunny.net/"
+      ],
+      "note": "bunny.net live today: confirmed via its own blog and docs, which also describe a brand-new Sandbox product built on its existing Magic Containers.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "ovhcloud",
+      "source_urls": [
+        "https://www.ovhcloud.com/"
+      ],
+      "note": "ovhcloud.com redirects to us.ovhcloud.com, live today, actively promoting current VPS and Public Cloud offerings with a 2026 copyright.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "back4app",
+      "source_urls": [
+        "https://www.back4app.com/"
+      ],
+      "note": "back4app.com live today: active signup for databases, auth, cloud functions, and web deployment; no page date shown.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "neon",
+      "source_urls": [
+        "https://neon.com/"
+      ],
+      "note": "neon.com live today: now describes itself as 'a complete backend from Databricks' built on Lakebase Postgres, reflecting Databricks' prior acquisition of Neon; still active at neon.com.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "uncloud",
+      "source_urls": [
+        "https://uncloud.run/"
+      ],
+      "note": "uncloud.run live today: active self-hosted project with 5.2K+ GitHub stars and an April 2026 deployment case study.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "beam",
+      "source_urls": [
+        "https://www.beam.cloud/"
+      ],
+      "note": "beam.cloud live today: lists current on-demand and serverless GPU pricing (e.g. H100 at $3.08/hr 'in stock now').",
+      "confidence": "medium"
+    },
+    {
+      "slug": "akamai-edgeworkers",
+      "source_urls": [
+        "https://www.akamai.com/products/serverless-computing-edgeworkers"
+      ],
+      "note": "akamai.com/products/serverless-computing-edgeworkers live today: describes EdgeWorkers as a current FaaS edge-compute product with a 30-day trial and 2026 copyright.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "together-ai",
+      "source_urls": [
+        "https://www.together.ai/"
+      ],
+      "note": "together.ai live today: active full-stack GPU/inference platform listing current Accelerated Compute and preemptible GPU cluster offerings.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "code-capsules",
+      "source_urls": [
+        "https://www.codecapsules.io/"
+      ],
+      "note": "codecapsules.io live today: describes itself as an active PaaS with current pricing and a 2026 copyright.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "hostinger",
+      "source_urls": [
+        "https://www.hostinger.com/"
+      ],
+      "note": "hostinger.com live today: lists active managed WordPress and shared/cloud web hosting with current customer and review counts.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "google-cloud-functions",
+      "source_urls": [
+        "https://cloud.google.com/functions"
+      ],
+      "note": "cloud.google.com/functions live today: now branded 'Cloud Run functions' per an on-page rename banner, with active quickstart, pricing, and release-notes links.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "firebase-hosting",
+      "source_urls": [
+        "https://firebase.google.com/products/hosting"
+      ],
+      "note": "firebase.google.com/products/hosting live today: describes Firebase Hosting as an active static-hosting product with a free tier and current docs links.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "red-hat-openshift",
+      "source_urls": [
+        "https://www.redhat.com/en/technologies/cloud-computing/openshift"
+      ],
+      "note": "redhat.com/.../openshift live today: announces 'Red Hat OpenShift 5' as current, with active managed/self-managed editions and a 2026 copyright.",
+      "confidence": "medium"
+    }
+  ]
+}

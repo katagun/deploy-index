@@ -1,0 +1,63 @@
+{
+  "added": [
+    "docker-sandboxes",
+    "coreweave-sandboxes",
+    "bunny-sandbox",
+    "better-stack-cloud"
+  ],
+  "updated": {
+    "a2-hosting": [
+      "source_urls"
+    ],
+    "codesandbox": [
+      "parent_slug"
+    ],
+    "tensordock": [
+      "parent_slug"
+    ]
+  },
+  "verified": [
+    "cherry-servers",
+    "qovery",
+    "rackspace",
+    "motherduck",
+    "akash-network",
+    "cloudcannon",
+    "crusoe-cloud",
+    "hostgator",
+    "zerops",
+    "cloud-foundry",
+    "exoscale",
+    "gitlab",
+    "dreamhost",
+    "bunny-net",
+    "ovhcloud",
+    "back4app",
+    "neon",
+    "uncloud",
+    "beam",
+    "akamai-edgeworkers",
+    "together-ai",
+    "code-capsules",
+    "hostinger",
+    "google-cloud-functions",
+    "firebase-hosting",
+    "red-hat-openshift"
+  ],
+  "skipped_low_confidence": [],
+  "identity_changes_not_applied": [
+    {
+      "slug": "a2-hosting",
+      "fields": [
+        "name",
+        "url"
+      ]
+    }
+  ],
+  "status_alerts_not_applied": [
+    "deno-deploy",
+    "tensordock",
+    "runloop",
+    "hathora"
+  ]
+}
