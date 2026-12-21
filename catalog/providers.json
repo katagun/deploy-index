@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_name": "DeployIndex",
-  "generated_on": "2026-08-23",
+  "generated_on": "2026-12-21",
   "methodology": "Seed inventory. Entries become verified through reviewed weekly research proposals.",
   "category_labels": {
     "hyperscale-cloud": "Hyperscale cloud",
@@ -53,11 +53,12 @@
       "summary": "Shared, managed WordPress, VPS, dedicated, and reseller hosting.",
       "best_for": "Managed CMS, agency, ecommerce, and conventional website hosting.",
       "source_urls": [
-        "https://www.a2hosting.com/"
+        "https://www.a2hosting.com/",
+        "https://hosting.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "a2hosting.com now issues a 301 redirect straight to hosting.com, and the hosting.com homepage no longer mentions A2 Hosting by name anywhere, consistent with 2025 third-party reporting of a hosting.com/World Host Group rebrand absorbing A2 Hosting. Proposed as an identity (name/URL) change for manual review; per policy this is never auto-applied."
     },
     {
       "slug": "acquia",
@@ -254,9 +255,9 @@
       "source_urls": [
         "https://www.akamai.com/products/serverless-computing-edgeworkers"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "akamai.com/products/serverless-computing-edgeworkers live today: describes EdgeWorkers as a current FaaS edge-compute product with a 30-day trial and 2026 copyright."
     },
     {
       "slug": "akamai-functions",
@@ -319,9 +320,9 @@
       "source_urls": [
         "https://akash.network/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "akash.network live today: describes a live console for deploying containers on its decentralized compute marketplace; no page date shown."
     },
     {
       "slug": "alibaba-cloud",
@@ -1400,9 +1401,9 @@
       "source_urls": [
         "https://www.back4app.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "back4app.com live today: active signup for databases, auth, cloud functions, and web deployment; no page date shown."
     },
     {
       "slug": "back4app-containers",
@@ -1579,9 +1580,9 @@
       "source_urls": [
         "https://www.beam.cloud/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "beam.cloud live today: lists current on-demand and serverless GPU pricing (e.g. H100 at $3.08/hr 'in stock now')."
     },
     {
       "slug": "bentocloud",
@@ -1651,6 +1652,43 @@
       "last_verified": null,
       "confidence": "seed",
       "change_note": "Initial catalog seed; awaiting source-by-source verification."
+    },
+    {
+      "slug": "better-stack-cloud",
+      "name": "Better Stack Cloud",
+      "url": "https://betterstack.com/cloud",
+      "entity_type": "provider",
+      "parent_slug": null,
+      "primary_category": "cloud-vps",
+      "categories": [
+        "cloud-vps",
+        "managed-kubernetes",
+        "database-platform"
+      ],
+      "capabilities": [
+        "dedicated-servers",
+        "managed-kubernetes",
+        "managed-databases",
+        "observability",
+        "mcp-server"
+      ],
+      "operating_models": [
+        "managed-cloud"
+      ],
+      "era": "modern",
+      "status": "active",
+      "availability": "general",
+      "open_source": false,
+      "launch_year": 2026,
+      "featured": false,
+      "summary": "A public cloud from observability company Better Stack, running on dedicated Dell hardware in Tier III data centers, with VPS-style servers, managed Kubernetes, managed databases, and built-in observability.",
+      "best_for": "Teams wanting budget-priced dedicated/VPS-style infrastructure bundled with managed Kubernetes, databases, and observability from one vendor.",
+      "source_urls": [
+        "https://betterstack.com/cloud"
+      ],
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "New candidate: Better Stack's own product page, read directly this run, confirms a public cloud launched December 1, 2026."
     },
     {
       "slug": "bluehost",
@@ -1757,6 +1795,41 @@
       "change_note": "Initial catalog seed; awaiting source-by-source verification."
     },
     {
+      "slug": "bunny-sandbox",
+      "name": "Bunny Sandbox",
+      "url": "https://bunny.net/docs/cli/commands/sandbox",
+      "entity_type": "product",
+      "parent_slug": "bunny-net",
+      "primary_category": "developer-sandbox",
+      "categories": [
+        "developer-sandbox"
+      ],
+      "capabilities": [
+        "code-execution",
+        "containers",
+        "cli",
+        "persistent-workspace"
+      ],
+      "operating_models": [
+        "managed-cloud"
+      ],
+      "era": "modern",
+      "status": "active",
+      "availability": "general",
+      "open_source": false,
+      "launch_year": 2026,
+      "featured": false,
+      "summary": "Disposable gVisor-isolated cloud containers, built on bunny.net's Magic Containers, for running AI coding agents such as Claude Code via a CLI with a 10GB persistent workspace.",
+      "best_for": "Quick, disposable cloud sandboxes for AI coding agents to build and test code without touching local infrastructure.",
+      "source_urls": [
+        "https://bunny.net/docs/cli/commands/sandbox",
+        "https://bunny.net/blog/introducing-bunny-sandbox-a-disposable-room-where-ai-can-build/"
+      ],
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "New candidate: bunny.net's own docs and blog, both read directly this run, confirm a new Sandbox product announced July 16, 2026, built on Magic Containers."
+    },
+    {
       "slug": "bunny-net",
       "name": "bunny.net",
       "url": "https://bunny.net/",
@@ -1789,9 +1862,9 @@
       "source_urls": [
         "https://bunny.net/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "bunny.net live today: confirmed via its own blog and docs, which also describe a brand-new Sandbox product built on its existing Magic Containers."
     },
     {
       "slug": "canine",
@@ -1929,9 +2002,9 @@
       "source_urls": [
         "https://www.cherryservers.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "cherryservers.com live today: lists Instant and Custom Dedicated Servers, a changelog, seven data-center locations, and a 2001-2026 copyright."
     },
     {
       "slug": "civo",
@@ -2133,9 +2206,9 @@
       "source_urls": [
         "https://www.cloudfoundry.org/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "cloudfoundry.org live today: describes itself as an active open-source platform with current project teams (Korifi, OSBAPI, Paketo Buildpacks) and a 2026 copyright."
     },
     {
       "slug": "cloudcannon",
@@ -2167,9 +2240,9 @@
       "source_urls": [
         "https://cloudcannon.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "cloudcannon.com live today: states 'CloudCannon builds and hosts your site (or BYO hosting)' with an active Hosting nav section."
     },
     {
       "slug": "cloudflare",
@@ -2595,16 +2668,16 @@
       "source_urls": [
         "https://www.codecapsules.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "codecapsules.io live today: describes itself as an active PaaS with current pricing and a 2026 copyright."
     },
     {
       "slug": "codesandbox",
       "name": "CodeSandbox",
       "url": "https://codesandbox.io/",
       "entity_type": "provider",
-      "parent_slug": null,
+      "parent_slug": "together-ai",
       "primary_category": "developer-sandbox",
       "categories": [
         "developer-sandbox"
@@ -2629,9 +2702,9 @@
       "source_urls": [
         "https://codesandbox.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "codesandbox.io's own homepage and footer state CodeSandbox 'is now part of Together AI' / 'CodeSandbox BV, a Together AI company,' tied to a joint announcement introducing the CodeSandbox SDK. The CodeSandbox brand and product keep operating on their own domain, so this is recorded as an ownership/parent change, not a status alert."
     },
     {
       "slug": "coherence",
@@ -2804,6 +2877,41 @@
       "change_note": "Initial catalog seed; awaiting source-by-source verification."
     },
     {
+      "slug": "coreweave-sandboxes",
+      "name": "CoreWeave Sandboxes",
+      "url": "https://coreweave.com/products/coreweave-sandboxes",
+      "entity_type": "product",
+      "parent_slug": "coreweave",
+      "primary_category": "developer-sandbox",
+      "categories": [
+        "developer-sandbox",
+        "gpu-ai-cloud"
+      ],
+      "capabilities": [
+        "code-execution",
+        "microvm-isolation",
+        "reinforcement-learning",
+        "gpu"
+      ],
+      "operating_models": [
+        "managed-cloud"
+      ],
+      "era": "modern",
+      "status": "active",
+      "availability": "general",
+      "open_source": false,
+      "launch_year": 2026,
+      "featured": false,
+      "summary": "Hardware-isolated microVM execution layer for agent tool use, evaluations, and reinforcement learning, running inside a customer's CoreWeave Kubernetes Service cluster or on CoreWeave-managed serverless capacity.",
+      "best_for": "Running untrusted agentic or RL workloads close to training and inference data already on CoreWeave infrastructure.",
+      "source_urls": [
+        "https://coreweave.com/products/coreweave-sandboxes"
+      ],
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "New candidate: CoreWeave's own product page, read directly this run, confirms a dedicated sandbox product for agentic/RL workloads."
+    },
+    {
       "slug": "crunchy-bridge",
       "name": "Crunchy Bridge",
       "url": "https://www.crunchydata.com/products/crunchy-bridge",
@@ -2866,9 +2974,9 @@
       "source_urls": [
         "https://www.crusoe.ai/cloud"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "crusoe.ai/cloud live today: lists current NVIDIA GB300/B300/H200 and AMD MI355X GPU options plus managed inference, with working login/signup links."
     },
     {
       "slug": "cudo-compute",
@@ -3309,6 +3417,40 @@
       "change_note": "Initial catalog seed; awaiting source-by-source verification."
     },
     {
+      "slug": "docker-sandboxes",
+      "name": "Docker Sandboxes",
+      "url": "https://www.docker.com/products/docker-sandboxes/",
+      "entity_type": "provider",
+      "parent_slug": null,
+      "primary_category": "developer-sandbox",
+      "categories": [
+        "developer-sandbox"
+      ],
+      "capabilities": [
+        "code-execution",
+        "microvm-isolation",
+        "cli",
+        "ai-agents"
+      ],
+      "operating_models": [
+        "managed-cloud"
+      ],
+      "era": "modern",
+      "status": "active",
+      "availability": "general",
+      "open_source": false,
+      "launch_year": 2026,
+      "featured": false,
+      "summary": "Disposable microVM sandboxes, run locally for free or metered in Docker's cloud, for executing AI coding agents like Claude Code and Copilot with per-sandbox hardware isolation.",
+      "best_for": "Running unsupervised coding agents in a hardware-isolated sandbox with its own kernel and private Docker Engine, locally or in Docker-managed cloud.",
+      "source_urls": [
+        "https://www.docker.com/products/docker-sandboxes/"
+      ],
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "New candidate: Docker's own product page, read directly this run, describes a live local+cloud microVM sandbox product for AI coding agents."
+    },
+    {
       "slug": "dokku",
       "name": "Dokku",
       "url": "https://dokku.com/",
@@ -3438,9 +3580,9 @@
       "source_urls": [
         "https://www.dreamhost.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "dreamhost.com live today: lists active WordPress and general web-hosting plans with current holiday pricing and a 2026 copyright."
     },
     {
       "slug": "e2b",
@@ -3742,9 +3884,9 @@
       "source_urls": [
         "https://www.exoscale.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "exoscale.com live today: lists current compute, managed Kubernetes, storage, networking, database, and AI offerings with a 2026 copyright."
     },
     {
       "slug": "fal",
@@ -3951,9 +4093,9 @@
       "source_urls": [
         "https://firebase.google.com/products/hosting"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "firebase.google.com/products/hosting live today: describes Firebase Hosting as an active static-hosting product with a free tier and current docs links."
     },
     {
       "slug": "fireworks-ai",
@@ -4459,9 +4601,9 @@
       "source_urls": [
         "https://gitlab.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "gitlab.com redirects to about.gitlab.com, live today, referencing current release 19.7 and active CI/CD, security, and Duo Agent Platform offerings."
     },
     {
       "slug": "gitlab-pages",
@@ -4772,9 +4914,9 @@
       "source_urls": [
         "https://cloud.google.com/functions"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "cloud.google.com/functions live today: now branded 'Cloud Run functions' per an on-page rename banner, with active quickstart, pricing, and release-notes links."
     },
     {
       "slug": "google-gke",
@@ -5206,9 +5348,9 @@
       "source_urls": [
         "https://www.hostgator.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "hostgator.com live today: advertises active managed WordPress and web hosting plans with a 2026 copyright footer."
     },
     {
       "slug": "hostinger",
@@ -5239,9 +5381,9 @@
       "source_urls": [
         "https://www.hostinger.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "hostinger.com live today: lists active managed WordPress and shared/cloud web hosting with current customer and review counts."
     },
     {
       "slug": "huawei-cloud",
@@ -6319,9 +6461,9 @@
       "source_urls": [
         "https://motherduck.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "motherduck.com live today: describes itself as a serverless data warehouse on DuckDB with current pricing tiers and case studies."
     },
     {
       "slug": "namecheap-hosting",
@@ -6455,9 +6597,9 @@
       "source_urls": [
         "https://neon.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "neon.com live today: now describes itself as 'a complete backend from Databricks' built on Lakebase Postgres, reflecting Databricks' prior acquisition of Neon; still active at neon.com."
     },
     {
       "slug": "netlify",
@@ -6997,9 +7139,9 @@
       "source_urls": [
         "https://www.ovhcloud.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "ovhcloud.com redirects to us.ovhcloud.com, live today, actively promoting current VPS and Public Cloud offerings with a 2026 copyright."
     },
     {
       "slug": "ovh-managed-kubernetes",
@@ -7549,9 +7691,9 @@
       "source_urls": [
         "https://www.qovery.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "qovery.com live today: FAQ confirms Qovery operates as a BYOC platform that orchestrates deployments while compute/data stay in the customer's own AWS/GCP/Azure account; 2026 copyright."
     },
     {
       "slug": "rackspace",
@@ -7582,9 +7724,9 @@
       "source_urls": [
         "https://www.rackspace.com/cloud"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "rackspace.com/cloud live today: lists current private-cloud and AMD Instinct GPU bare-metal/Kubernetes offerings with 24x7x365 managed ops and a 2026 copyright."
     },
     {
       "slug": "railway",
@@ -7690,9 +7832,9 @@
       "source_urls": [
         "https://www.redhat.com/en/technologies/cloud-computing/openshift"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "redhat.com/.../openshift live today: announces 'Red Hat OpenShift 5' as current, with active managed/self-managed editions and a 2026 copyright."
     },
     {
       "slug": "redis-cloud",
@@ -8771,7 +8913,7 @@
       "name": "TensorDock",
       "url": "https://www.tensordock.com/",
       "entity_type": "provider",
-      "parent_slug": null,
+      "parent_slug": "lightning-ai",
       "primary_category": "gpu-ai-cloud",
       "categories": [
         "gpu-ai-cloud"
@@ -8795,9 +8937,9 @@
       "source_urls": [
         "https://www.tensordock.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "tensordock.com's own homepage now reads 'TensorDock is now Lightning AI' and links only to 'Go to Lightning AI,' with no surviving TensorDock product page, following the 2025 Voltage Park acquisition of TensorDock and Voltage Park's January 2026 merger into Lightning AI. Recording ownership via parent_slug; the companion status_alert covers whether the slug itself should move to sunset."
     },
     {
       "slug": "timescale-cloud",
@@ -8860,9 +9002,9 @@
       "source_urls": [
         "https://www.together.ai/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "together.ai live today: active full-stack GPU/inference platform listing current Accelerated Compute and preemptible GPU cluster offerings."
     },
     {
       "slug": "tsuru",
@@ -8961,9 +9103,9 @@
       "source_urls": [
         "https://uncloud.run/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "uncloud.run live today: active self-hosted project with 5.2K+ GitHub stars and an April 2026 deployment case study."
     },
     {
       "slug": "upcloud",
@@ -9588,9 +9730,9 @@
       "source_urls": [
         "https://zerops.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-21",
+      "confidence": "medium",
+      "change_note": "zerops.io live today: active signup with free credits and current EU/US hosting; its newer 'Platform' product is marked public beta, worth a future look."
     }
   ]
 }
