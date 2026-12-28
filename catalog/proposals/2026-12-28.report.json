@@ -1,0 +1,55 @@
+{
+  "added": [],
+  "updated": {},
+  "verified": [
+    "backendless",
+    "amazon-ebs",
+    "ionos-cloud",
+    "upstash",
+    "akash-network",
+    "github",
+    "wasmer-edge",
+    "appwrite-sites",
+    "linode-kubernetes",
+    "dreamhost",
+    "coolify",
+    "azure-functions",
+    "neocities",
+    "heroic-cloud",
+    "civo",
+    "scalingo",
+    "gitlab-pages",
+    "cloud-foundry",
+    "edgegap",
+    "rackspace",
+    "sliplane",
+    "tencent-cloud",
+    "aws-amplify-hosting",
+    "vercel-functions",
+    "wordpress-com",
+    "servers-com",
+    "daytona",
+    "replit",
+    "skyhook",
+    "azure",
+    "aws-ecs-fargate",
+    "aws-elastic-beanstalk"
+  ],
+  "skipped_low_confidence": [
+    {
+      "kind": "checked_active",
+      "slug": "tsuru"
+    },
+    {
+      "kind": "checked_active",
+      "slug": "nullstone"
+    }
+  ],
+  "identity_changes_not_applied": [],
+  "status_alerts_not_applied": [
+    "hathora",
+    "tembo",
+    "defang",
+    "ona"
+  ]
+}
