@@ -1,0 +1,381 @@
+{
+  "proposal_version": 1,
+  "research_date": "2026-12-28",
+  "catalog_generated_on": "2026-08-23",
+  "research_model": "fixture",
+  "response_id": "fixture",
+  "usage": null,
+  "rotation_slugs": [
+    "backendless",
+    "leaseweb",
+    "amazon-ebs",
+    "defang",
+    "ionos-cloud",
+    "upstash",
+    "akash-network",
+    "github",
+    "wasmer-edge",
+    "appwrite-sites",
+    "hathora",
+    "bentocloud",
+    "azure",
+    "aws-ecs-fargate",
+    "linode-kubernetes",
+    "dreamhost",
+    "aws-elastic-beanstalk",
+    "coolify",
+    "azure-functions",
+    "neocities",
+    "oracle-container-instances",
+    "bentoml",
+    "openmetal",
+    "heroic-cloud",
+    "civo",
+    "genesis-cloud",
+    "scalingo",
+    "gitlab-pages",
+    "tembo",
+    "cloud-foundry",
+    "edgegap",
+    "tsuru",
+    "rackspace",
+    "sliplane",
+    "nullstone",
+    "tencent-cloud",
+    "aws-amplify-hosting",
+    "vercel-functions",
+    "ona",
+    "wordpress-com",
+    "servers-com",
+    "contabo",
+    "daytona",
+    "replit",
+    "skyhook"
+  ],
+  "summary": "Weekly scan for 2026-12-28. WebFetch was reachable for most first-party pages this run (unlike the usual egress-blocked pattern), so coverage is broader than typical: 34 of 45 supplied batch slugs were re-read directly from their own official pages and found unchanged (checked_active). The other 11 could not be verified - some returned HTTP 403/503 from the proxy, two domains failed DNS resolution (bentoml.com, affecting bentoml/bentocloud), one had unreadably thin content (leaseweb) - these failures are not treated as shutdown evidence and are simply left unverified. Four material changes were found and read first-party, reported as status_alerts for manual review rather than auto-applied: Hathora wound down game-hosting and hathora.dev now redirects to Nitrado's GameFabric; Tembo pivoted entirely from managed Postgres to AI coding-agent orchestration; Defang's hosted SaaS is scheduled to shut down 2027-01-01 in favor of open source; Ona's (formerly Gitpod) acquisition by OpenAI officially closed 2026-08-10. Discovery search surfaced candidates (Kong Volcano, AGBCLOUD, Frappe Cloud, Docker Sandboxes, Cirrascale, Velda) but none could be confirmed by successfully reading their own official page this run - DNS failures, 403s, or 404s on the specific product URL - so no new_candidates are proposed rather than guessing at an unverified URL. No updates are proposed this run.",
+  "new_candidates": [],
+  "updates": [],
+  "status_alerts": [
+    {
+      "slug": "hathora",
+      "proposed_status": "sunset",
+      "proposed_availability": "discontinued",
+      "effective_date": null,
+      "rationale": "hathora.dev now permanently redirects (301) straight to gamefabric.com, with no Hathora content served at the canonical URL. An official Nitrado/Hathora press release (gamespress.com, dated 2026-03-04) describes a 'structured and supported transition' of Hathora's game-hosting customers to Nitrado's GameFabric platform after Hathora decided to wind down its gaming-infrastructure business; independent press (GamesBeat) reports Hathora's team moved to Fireworks AI for inference work. GameFabric's own homepage does not mention Hathora by name, so it should not be treated as a simple rebrand - it reads as a wind-down with a customer handoff to a different company. Recommend marking this entry sunset/discontinued on manual review, and separately evaluating GameFabric (https://gamefabric.com/, run by Nitrado/marbis GmbH) as its own new candidate rather than merging identities.",
+      "source_urls": [
+        "https://hathora.dev/",
+        "https://www.gamespress.com/Nitrado-and-Hathora-collaborate-on-customer-transition-to-GameFabric"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "slug": "tembo",
+      "proposed_status": "transitioning",
+      "proposed_availability": "general",
+      "effective_date": null,
+      "rationale": "Tembo's own homepage (tembo.io) now describes an AI-coding-agent orchestration platform (running Claude Code, Codex, Cursor, and others in isolated cloud environments) and states the company 'previously offered a managed Postgres platform (Tembo Cloud)' but 'now focuses entirely on running AI coding agents.' This is a major pivot away from the database-platform category this entry is currently filed under - Tembo no longer offers managed Postgres hosting as its product. Recommend manual review of primary_category/summary/best_for (a developer-sandbox or backend-platform classification would fit the current product far better).",
+      "source_urls": [
+        "https://tembo.io/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "slug": "defang",
+      "proposed_status": "transitioning",
+      "proposed_availability": "existing-customers-only",
+      "effective_date": "2027-01-01",
+      "rationale": "Defang's own blog post, 'Defang's Next Chapter: An Open-Source Future' (defang.io/blog/post/defangs-next-chapter-an-open-source-future/, dated 2026-12-02), and a matching homepage banner state that Defang will discontinue its two hosted SaaS offerings - Defang Deploy and Defang Station - on 2027-01-01, and that Defang has already stopped accepting payments for them. Defang Deploy and AgentBox continue as open source, self-hosted in the customer's own cloud account. Recommend reviewing availability/operating_models once the 2027-01-01 cutover passes, since the hosted backend will no longer exist.",
+      "source_urls": [
+        "https://defang.io/",
+        "https://defang.io/blog/post/defangs-next-chapter-an-open-source-future/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "slug": "ona",
+      "proposed_status": "active",
+      "proposed_availability": "general",
+      "effective_date": "2026-08-10",
+      "rationale": "Ona's own announcement (ona.com/stories/ona-joins-openai) confirms OpenAI's acquisition of Ona (the company formerly known as Gitpod - gitpod.io now 308-redirects to ona.com) officially closed on 2026-08-10, and Ona is now part of OpenAI's Codex team. OpenAI's own blog post (openai.com/blog/openai-to-acquire-ona) corroborates the deal. The page states Ona will continue supporting customers under existing commitments, so status/availability are not changing in this proposal, but ownership has materially changed. Recommend manual review of this entry's ownership/parent metadata and summary to reflect that Ona is now an OpenAI product rather than an independent company.",
+      "source_urls": [
+        "https://ona.com/stories/ona-joins-openai",
+        "https://openai.com/blog/openai-to-acquire-ona"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "checked_active": [
+    {
+      "slug": "backendless",
+      "source_urls": [
+        "https://backendless.com/"
+      ],
+      "note": "Backendless homepage (2013-2026 copyright) describes the same no-code/low-code app platform with Backendless Cloud, Pro, and Managed hosting. No shutdown, acquisition, or rebrand language found.",
+      "confidence": "high"
+    },
+    {
+      "slug": "amazon-ebs",
+      "source_urls": [
+        "https://aws.amazon.com/ebs/"
+      ],
+      "note": "AWS EBS product page describes current features (gp3a, io2a adaptive volumes) in present tense. No deprecation or end-of-life notice.",
+      "confidence": "high"
+    },
+    {
+      "slug": "ionos-cloud",
+      "source_urls": [
+        "https://cloud.ionos.com/"
+      ],
+      "note": "IONOS Cloud page describes an active enterprise public cloud with compute, storage, Kubernetes, and new AI/GPU offerings. No outage, shutdown, or ownership change mentioned.",
+      "confidence": "high"
+    },
+    {
+      "slug": "upstash",
+      "source_urls": [
+        "https://upstash.com/"
+      ],
+      "note": "Upstash homepage (c. 2026 footer) lists Redis, Vector, QStash, Workflow, Box, and Blob as current products. No shutdown, acquisition, or rebrand language.",
+      "confidence": "high"
+    },
+    {
+      "slug": "akash-network",
+      "source_urls": [
+        "https://akash.network/"
+      ],
+      "note": "Akash Network page describes AkashML, Akash Console, and Ray cluster provisioning as current offerings; only a 'coming soon' forward market, no status change.",
+      "confidence": "high"
+    },
+    {
+      "slug": "github",
+      "source_urls": [
+        "https://github.com/"
+      ],
+      "note": "GitHub homepage shows live December 2026 activity (PRs, stars, pushes) and a 2026 copyright footer. No incident or status-change language found.",
+      "confidence": "high"
+    },
+    {
+      "slug": "wasmer-edge",
+      "source_urls": [
+        "https://wasmer.io/products/edge"
+      ],
+      "note": "Wasmer Edge product page describes the same serverless edge deployment offering with current pricing figures. No status change found.",
+      "confidence": "high"
+    },
+    {
+      "slug": "appwrite-sites",
+      "source_urls": [
+        "https://appwrite.io/products/sites"
+      ],
+      "note": "Appwrite Sites page describes the same Git-deploy static/SSR hosting product with current feature set (rollbacks, custom domains, CLI/Terraform/MCP tooling). No status change.",
+      "confidence": "high"
+    },
+    {
+      "slug": "linode-kubernetes",
+      "source_urls": [
+        "https://www.linode.com/products/kubernetes/"
+      ],
+      "note": "linode.com/products/kubernetes/ redirects (301) to akamai.com/products/kubernetes, but LKE branding, login.linode.com, and the Linode name are all still in active use alongside the Akamai Cloud umbrella; no discontinuation of LKE itself.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "dreamhost",
+      "source_urls": [
+        "https://www.dreamhost.com/"
+      ],
+      "note": "DreamHost homepage lists current WordPress/VPS/dedicated hosting products and states it remains independent and employee-owned since 1997. No acquisition or shutdown language.",
+      "confidence": "high"
+    },
+    {
+      "slug": "coolify",
+      "source_urls": [
+        "https://coolify.io/"
+      ],
+      "note": "Coolify homepage confirms it is still open source and free, with coolLabs Solutions Kft. as copyright holder; feature set (MCP server, one-click DBs) matches current record. No ownership or status change.",
+      "confidence": "high"
+    },
+    {
+      "slug": "azure-functions",
+      "source_urls": [
+        "https://azure.microsoft.com/products/functions"
+      ],
+      "note": "Azure Functions product page is current and active; the only retirement notice found is for the Linux Consumption Plan specifically, retiring September 2028, not the service itself.",
+      "confidence": "high"
+    },
+    {
+      "slug": "neocities",
+      "source_urls": [
+        "https://neocities.org/"
+      ],
+      "note": "Neocities homepage describes the same free static-hosting service funded by supporter accounts and donations. No shutdown notice.",
+      "confidence": "high"
+    },
+    {
+      "slug": "heroic-cloud",
+      "source_urls": [
+        "https://heroiclabs.com/heroic-cloud/"
+      ],
+      "note": "Heroic Cloud marketing page describes the same managed Nakama/Satori hosting offering. Page gives no explicit status statement either way, but no shutdown/acquisition language.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "civo",
+      "source_urls": [
+        "https://www.civo.com/"
+      ],
+      "note": "Civo homepage describes the same Kubernetes/cloud/AI-GPU offerings, now positioned as a 'Sovereign Cloud and AI' neocloud; no acquisition or shutdown language.",
+      "confidence": "high"
+    },
+    {
+      "slug": "scalingo",
+      "source_urls": [
+        "https://scalingo.com/"
+      ],
+      "note": "Scalingo homepage confirms the same European PaaS/DBaaS offering (Git deploy, managed Postgres/MySQL) with EU-only datacenters. No shutdown or acquisition language.",
+      "confidence": "high"
+    },
+    {
+      "slug": "gitlab-pages",
+      "source_urls": [
+        "https://docs.gitlab.com/user/project/pages/"
+      ],
+      "note": "GitLab Pages documentation is current, listing recent 17.x release notes, with no deprecation notice.",
+      "confidence": "high"
+    },
+    {
+      "slug": "cloud-foundry",
+      "source_urls": [
+        "https://www.cloudfoundry.org/"
+      ],
+      "note": "Cloud Foundry Foundation homepage (copyright 2026) lists Korifi, Open Service Broker API, and Paketo Buildpacks as current projects; community stats are stale (2019-era) but no shutdown notice.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "edgegap",
+      "source_urls": [
+        "https://edgegap.com/"
+      ],
+      "note": "Edgegap homepage describes the same edge game-server hosting, matchmaking, and orchestration offering as an active company with ongoing product news. No shutdown/acquisition language.",
+      "confidence": "high"
+    },
+    {
+      "slug": "tsuru",
+      "source_urls": [
+        "https://tsuru.io/"
+      ],
+      "note": "tsuru.io loads and still describes tsuru as an open-source PaaS with links to docs/GitHub/mailing list, but the page gives no explicit confirmation of current maintenance activity.",
+      "confidence": "low"
+    },
+    {
+      "slug": "rackspace",
+      "source_urls": [
+        "https://www.rackspace.com/cloud"
+      ],
+      "note": "rackspace.com/cloud now serves a Rackspace Technology page covering Enterprise AI, Private Cloud, and managed services; the page no longer names a product called 'Rackspace Cloud' specifically, though the company and cloud-related offerings are clearly active.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "sliplane",
+      "source_urls": [
+        "https://sliplane.io/"
+      ],
+      "note": "Sliplane homepage confirms the same Berlin-based App Runtime/managed Postgres/object storage offering with per-server pricing. No shutdown or acquisition language.",
+      "confidence": "high"
+    },
+    {
+      "slug": "nullstone",
+      "source_urls": [
+        "https://nullstone.io/"
+      ],
+      "note": "nullstone.io loads with working navigation and the same BYOC developer-platform description, but the page carries no dates, so recency can't be confirmed beyond this snapshot.",
+      "confidence": "low"
+    },
+    {
+      "slug": "tencent-cloud",
+      "source_urls": [
+        "https://www.tencentcloud.com/"
+      ],
+      "note": "Tencent Cloud homepage loads normally with active promotions and region counts; no outage or status-change banner, though the page itself carries no date.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "aws-amplify-hosting",
+      "source_urls": [
+        "https://aws.amazon.com/amplify/hosting/"
+      ],
+      "note": "AWS Amplify Hosting page describes the service in the present tense with no deprecation notice.",
+      "confidence": "high"
+    },
+    {
+      "slug": "vercel-functions",
+      "source_urls": [
+        "https://vercel.com/docs/functions"
+      ],
+      "note": "Vercel Functions docs page (lastUpdated 2026-12-16) is current and describes the same request-driven function product alongside Workflows and Sandbox.",
+      "confidence": "high"
+    },
+    {
+      "slug": "wordpress-com",
+      "source_urls": [
+        "https://wordpress.com/hosting/"
+      ],
+      "note": "WordPress.com hosting page confirms the same managed WordPress offering from Automattic/WP Cloud, with current plan pricing. No shutdown or ownership-change language.",
+      "confidence": "high"
+    },
+    {
+      "slug": "servers-com",
+      "source_urls": [
+        "https://www.servers.com/"
+      ],
+      "note": "Servers.com page confirms the same bare-metal/cloud offering, now shown as 'Servers.com by Nexcess' with Nexcess/LiquidWeb links in the header; relationship not explained on-page, but no shutdown language.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "daytona",
+      "source_urls": [
+        "https://www.daytona.io/"
+      ],
+      "note": "Daytona homepage confirms the same AI-sandbox product (sub-90ms creation, SDKs, computer-use). No shutdown or acquisition language.",
+      "confidence": "high"
+    },
+    {
+      "slug": "replit",
+      "source_urls": [
+        "https://replit.com/"
+      ],
+      "note": "Replit homepage confirms the same AI app-building product with current Agent 4/pricing details and a Databricks integration partnership (not an acquisition). No shutdown language.",
+      "confidence": "high"
+    },
+    {
+      "slug": "skyhook",
+      "source_urls": [
+        "https://www.skyhook.io/"
+      ],
+      "note": "Skyhook homepage confirms the same internal-developer-platform (Skyhook Platform) and Radar products; page does not describe it as a hosting provider itself, consistent with it running on the customer's own infrastructure.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "azure",
+      "source_urls": [
+        "https://azure.microsoft.com/"
+      ],
+      "note": "Azure homepage loads and promotes current GA announcements (HorizonDB, Cobalt 200 VMs); it is a marketing page with no explicit platform-health statement, but no shutdown/status-change language.",
+      "confidence": "medium"
+    },
+    {
+      "slug": "aws-ecs-fargate",
+      "source_urls": [
+        "https://aws.amazon.com/fargate/"
+      ],
+      "note": "AWS Fargate page describes the same serverless container compute engine for ECS/EKS in the present tense. No deprecation notice.",
+      "confidence": "high"
+    },
+    {
+      "slug": "aws-elastic-beanstalk",
+      "source_urls": [
+        "https://aws.amazon.com/elasticbeanstalk/"
+      ],
+      "note": "AWS Elastic Beanstalk page confirms the service is active, with Standard Mode described as the actively maintained deployment model. No end-of-life notice for the service itself.",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_name": "DeployIndex",
-  "generated_on": "2026-08-23",
+  "generated_on": "2026-12-28",
   "methodology": "Seed inventory. Entries become verified through reviewed weekly research proposals.",
   "category_labels": {
     "hyperscale-cloud": "Hyperscale cloud",
@@ -319,9 +319,9 @@
       "source_urls": [
         "https://akash.network/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Akash Network page describes AkashML, Akash Console, and Ray cluster provisioning as current offerings; only a 'coming soon' forward market, no status change."
     },
     {
       "slug": "alibaba-cloud",
@@ -425,9 +425,9 @@
       "source_urls": [
         "https://aws.amazon.com/ebs/"
       ],
-      "last_verified": "2026-08-30",
+      "last_verified": "2026-12-28",
       "confidence": "high",
-      "change_note": "Added while extending the pricing dataset to block storage; the catalog listed the parent clouds but none of their volume products."
+      "change_note": "AWS EBS product page describes current features (gp3a, io2a adaptive volumes) in present tense. No deprecation or end-of-life notice."
     },
     {
       "slug": "aws-ecs-express",
@@ -494,9 +494,9 @@
       "source_urls": [
         "https://aws.amazon.com/fargate/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "AWS Fargate page describes the same serverless container compute engine for ECS/EKS in the present tense. No deprecation notice."
     },
     {
       "slug": "amazon-eks",
@@ -817,9 +817,9 @@
       "source_urls": [
         "https://appwrite.io/products/sites"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Appwrite Sites page describes the same Git-deploy static/SSR hosting product with current feature set (rollbacks, custom domains, CLI/Terraform/MCP tooling). No status change."
     },
     {
       "slug": "aptible",
@@ -1019,9 +1019,9 @@
       "source_urls": [
         "https://aws.amazon.com/amplify/hosting/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "AWS Amplify Hosting page describes the service in the present tense with no deprecation notice."
     },
     {
       "slug": "aws-app-runner",
@@ -1087,9 +1087,9 @@
       "source_urls": [
         "https://aws.amazon.com/elasticbeanstalk/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "AWS Elastic Beanstalk page confirms the service is active, with Standard Mode described as the actively maintained deployment model. No end-of-life notice for the service itself."
     },
     {
       "slug": "aws-lambda",
@@ -1229,9 +1229,9 @@
       "source_urls": [
         "https://azure.microsoft.com/products/functions"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Azure Functions product page is current and active; the only retirement notice found is for the Linux Consumption Plan specifically, retiring September 2028, not the service itself."
     },
     {
       "slug": "azure-aks",
@@ -1469,9 +1469,9 @@
       "source_urls": [
         "https://backendless.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Backendless homepage (2013-2026 copyright) describes the same no-code/low-code app platform with Backendless Cloud, Pro, and Managed hosting. No shutdown, acquisition, or rebrand language found."
     },
     {
       "slug": "baidu-ai-cloud",
@@ -1962,9 +1962,9 @@
       "source_urls": [
         "https://www.civo.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Civo homepage describes the same Kubernetes/cloud/AI-GPU offerings, now positioned as a 'Sovereign Cloud and AI' neocloud; no acquisition or shutdown language."
     },
     {
       "slug": "civo-kubernetes",
@@ -2133,9 +2133,9 @@
       "source_urls": [
         "https://www.cloudfoundry.org/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "medium",
+      "change_note": "Cloud Foundry Foundation homepage (copyright 2026) lists Korifi, Open Service Broker API, and Paketo Buildpacks as current projects; community stats are stale (2019-era) but no shutdown notice."
     },
     {
       "slug": "cloudcannon",
@@ -2762,9 +2762,9 @@
       "source_urls": [
         "https://coolify.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Coolify homepage confirms it is still open source and free, with coolLabs Solutions Kft. as copyright holder; feature set (MCP server, one-click DBs) matches current record. No ownership or status change."
     },
     {
       "slug": "coreweave",
@@ -2963,9 +2963,9 @@
       "source_urls": [
         "https://www.daytona.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Daytona homepage confirms the same AI-sandbox product (sub-90ms creation, SDKs, computer-use). No shutdown or acquisition language."
     },
     {
       "slug": "dbos-cloud",
@@ -3438,9 +3438,9 @@
       "source_urls": [
         "https://www.dreamhost.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "DreamHost homepage lists current WordPress/VPS/dedicated hosting products and states it remains independent and employee-owned since 1997. No acquisition or shutdown language."
     },
     {
       "slug": "e2b",
@@ -3540,9 +3540,9 @@
       "source_urls": [
         "https://edgegap.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Reclassified as a provider: Edgegap is an independent company, not a product of another catalog entry."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Edgegap homepage describes the same edge game-server hosting, matchmaking, and orchestration offering as an active company with ongoing product news. No shutdown/acquisition language."
     },
     {
       "slug": "edgio",
@@ -4356,9 +4356,9 @@
       "source_urls": [
         "https://github.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "GitHub homepage shows live December 2026 activity (PRs, stars, pushes) and a 2026 copyright footer. No incident or status-change language found."
     },
     {
       "slug": "codespaces",
@@ -4492,9 +4492,9 @@
       "source_urls": [
         "https://docs.gitlab.com/user/project/pages/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "GitLab Pages documentation is current, listing recent 17.x release notes, with no deprecation notice."
     },
     {
       "slug": "gitpod",
@@ -5041,9 +5041,9 @@
       "source_urls": [
         "https://heroiclabs.com/heroic-cloud/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "medium",
+      "change_note": "Heroic Cloud marketing page describes the same managed Nakama/Satori hosting offering. Page gives no explicit status statement either way, but no shutdown/acquisition language."
     },
     {
       "slug": "heroku",
@@ -5632,9 +5632,9 @@
       "source_urls": [
         "https://cloud.ionos.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "IONOS Cloud page describes an active enterprise public cloud with compute, storage, Kubernetes, and new AI/GPU offerings. No outage, shutdown, or ownership change mentioned."
     },
     {
       "slug": "kamatera",
@@ -6133,9 +6133,9 @@
       "source_urls": [
         "https://www.linode.com/products/kubernetes/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "medium",
+      "change_note": "linode.com/products/kubernetes/ redirects (301) to akamai.com/products/kubernetes, but LKE branding, login.linode.com, and the Linode name are all still in active use alongside the Akamai Cloud umbrella; no discontinuation of LKE itself."
     },
     {
       "slug": "liquid-web",
@@ -6211,9 +6211,9 @@
       "source_urls": [
         "https://azure.microsoft.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-28",
+      "confidence": "medium",
+      "change_note": "Azure homepage loads and promotes current GA announcements (HorizonDB, Cobalt 200 VMs); it is a marketing page with no explicit platform-health statement, but no shutdown/status-change language."
     },
     {
       "slug": "modal",
@@ -6421,9 +6421,9 @@
       "source_urls": [
         "https://neocities.org/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Neocities homepage describes the same free static-hosting service funded by supporter accounts and donations. No shutdown notice."
     },
     {
       "slug": "neon",
@@ -7582,9 +7582,9 @@
       "source_urls": [
         "https://www.rackspace.com/cloud"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "medium",
+      "change_note": "rackspace.com/cloud now serves a Rackspace Technology page covering Enterprise AI, Private Cloud, and managed services; the page no longer names a product called 'Rackspace Cloud' specifically, though the company and cloud-related offerings are clearly active."
     },
     {
       "slug": "railway",
@@ -7833,9 +7833,9 @@
       "source_urls": [
         "https://replit.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Replit homepage confirms the same AI app-building product with current Agent 4/pricing details and a Databricks integration partnership (not an acquisition). No shutdown language."
     },
     {
       "slug": "replit-deployments",
@@ -8176,9 +8176,9 @@
       "source_urls": [
         "https://scalingo.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Scalingo homepage confirms the same European PaaS/DBaaS offering (Git deploy, managed Postgres/MySQL) with EU-only datacenters. No shutdown or acquisition language."
     },
     {
       "entity_type": "product",
@@ -8277,9 +8277,9 @@
       "source_urls": [
         "https://www.servers.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "medium",
+      "change_note": "Servers.com page confirms the same bare-metal/cloud offering, now shown as 'Servers.com by Nexcess' with Nexcess/LiquidWeb links in the header; relationship not explained on-page, but no shutdown language."
     },
     {
       "slug": "sevalla",
@@ -8416,9 +8416,9 @@
       "source_urls": [
         "https://www.skyhook.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "medium",
+      "change_note": "Skyhook homepage confirms the same internal-developer-platform (Skyhook Platform) and Radar products; page does not describe it as a hosting provider itself, consistent with it running on the customer's own infrastructure."
     },
     {
       "slug": "sliplane",
@@ -8452,9 +8452,9 @@
       "source_urls": [
         "https://sliplane.io/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Sliplane homepage confirms the same Berlin-based App Runtime/managed Postgres/object storage offering with per-server pricing. No shutdown or acquisition language."
     },
     {
       "slug": "spheron",
@@ -8762,9 +8762,9 @@
       "source_urls": [
         "https://www.tencentcloud.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Initial catalog seed; awaiting source-by-source verification."
+      "last_verified": "2026-12-28",
+      "confidence": "medium",
+      "change_note": "Tencent Cloud homepage loads normally with active promotions and region counts; no outage or status-change banner, though the page itself carries no date."
     },
     {
       "slug": "tensordock",
@@ -9028,9 +9028,9 @@
       "source_urls": [
         "https://upstash.com/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Upstash homepage (c. 2026 footer) lists Redis, Vector, QStash, Workflow, Box, and Blob as current products. No shutdown, acquisition, or rebrand language."
     },
     {
       "slug": "upsun",
@@ -9207,9 +9207,9 @@
       "source_urls": [
         "https://vercel.com/docs/functions"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Vercel Functions docs page (lastUpdated 2026-12-16) is current and describes the same request-driven function product alongside Workflows and Sandbox."
     },
     {
       "slug": "vercel-sandbox",
@@ -9343,9 +9343,9 @@
       "source_urls": [
         "https://wasmer.io/products/edge"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "Wasmer Edge product page describes the same serverless edge deployment offering with current pricing figures. No status change found."
     },
     {
       "slug": "wordpress-com",
@@ -9377,9 +9377,9 @@
       "source_urls": [
         "https://wordpress.com/hosting/"
       ],
-      "last_verified": null,
-      "confidence": "seed",
-      "change_note": "Tagged free-tier capability: the platform documents a free plan or always-free allowance, not merely a one-time trial credit."
+      "last_verified": "2026-12-28",
+      "confidence": "high",
+      "change_note": "WordPress.com hosting page confirms the same managed WordPress offering from Automattic/WP Cloud, with current plan pricing. No shutdown or ownership-change language."
     },
     {
       "slug": "wp-engine",
